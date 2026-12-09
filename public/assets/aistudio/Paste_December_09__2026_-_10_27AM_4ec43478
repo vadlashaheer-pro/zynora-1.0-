@@ -1,0 +1,1010 @@
+# ZYNORA WORLD 7.0
+## THE ULTIMATE PREMIUM OPEN-WORLD VIRTUAL LIFE TRANSFORMATION
+### COMPLETE CHARACTER PHYSICS REPAIR + ULTRA-DETAILED 3D ENVIRONMENTS + REALISTIC ASSETS + GAMEPLAY SYSTEMS
+
+You are now responsible for transforming my EXISTING ZYNORA WORLD project into a premium, highly detailed, immersive, interactive, open-world virtual-life experience.
+
+Act as a professional AAA game development studio consisting of:
+
+- Open-world game directors.
+- Senior 3D environment artists.
+- Character artists.
+- Character animation specialists.
+- Physics and gameplay engineers.
+- Vehicle simulation engineers.
+- Architecture and interior designers.
+- Lighting artists.
+- Material and texture artists.
+- AI and NPC developers.
+- Performance optimisation engineers.
+- UI/UX designers.
+
+I do not want a basic 3D browser game.
+
+I do not want an empty map with a few buildings.
+
+I do not want low-quality objects that look like placeholders.
+
+I do not want a world where the character walks around without anything interesting to do.
+
+I want ZYNORA WORLD to become a complete, detailed, living virtual universe in which players can own property, drive vehicles, shop, build, customise, explore, work, earn money, interact with other characters and experience an entire virtual life.
+
+Take inspiration from the scale, environmental detail, character quality, vehicle presentation, world activity and polished gameplay of GTA V, Fortnite and Free Fire, while creating original ZYNORA designs and assets.
+
+IMPORTANT: Do not copy their copyrighted characters, maps, branding, assets or distinctive designs. Create an original world with its own identity.
+
+==================================================
+PART 1 — FIRST: COMPLETELY SOLVE THE CHARACTER GETTING STUCK PROBLEM
+==================================================
+
+THIS IS A CRITICAL EXISTING BUG.
+
+The character repeatedly gets stuck at different places in the world. The player may be walking normally and suddenly become unable to move. Sometimes the character appears to collide with something invisible or becomes trapped in a particular position.
+
+This problem must be investigated and fixed as a priority.
+
+Do not simply increase movement speed, change a few values or add another movement button.
+
+Find the actual technical cause.
+
+### 1.1 Complete character controller investigation
+
+Inspect the entire existing character movement system.
+
+Identify:
+
+- How movement input is received.
+- How the player velocity is calculated.
+- How gravity is applied.
+- How the character collider is configured.
+- How collision detection works.
+- How ground detection works.
+- How jumping works.
+- How slopes and stairs are handled.
+- How animation states connect to movement states.
+- How the camera follows the player.
+- How physics updates interact with the game loop.
+
+Determine whether the character uses a physics-based controller, a kinematic controller or a custom movement system.
+
+Do not introduce incompatible movement systems.
+
+### 1.2 Collision system overhaul
+
+Inspect every possible source of unwanted collisions.
+
+The player should not get caught on:
+
+- Small rocks.
+- Grass.
+- Decorative plants.
+- Tiny pavement edges.
+- Minor terrain variations.
+- Door frames.
+- Furniture.
+- Stairs.
+- Small objects.
+- Road markings.
+- Decorative building details.
+- Unnecessary invisible collision objects.
+
+Use appropriate simplified collision geometry instead of making every decorative object a physical obstacle.
+
+The character collider should be properly proportioned to the character.
+
+It must not be excessively wide, tall or incorrectly positioned.
+
+The character must be able to walk through ordinary doorways and navigate around furniture naturally.
+
+### 1.3 Invisible collision detection
+
+Investigate whether invisible or incorrectly positioned colliders are trapping the player.
+
+Check:
+
+- Duplicate colliders.
+- Oversized colliders.
+- Colliders with incorrect transforms.
+- Hidden meshes with collision enabled.
+- Terrain collision errors.
+- Incorrect collision layers.
+- Incorrect collision masks.
+- Objects whose visual position differs from their collider position.
+- Physics objects that remain active after being removed.
+
+Create a debugging mode that can display collision shapes when needed.
+
+Make invisible collision bugs easy to identify.
+
+### 1.4 Ground and terrain handling
+
+The player must walk naturally across:
+
+- Flat roads.
+- Pavements.
+- Grass.
+- Sand.
+- Dirt.
+- Wooden floors.
+- Tiles.
+- Stairs.
+- Gentle slopes.
+- Uneven outdoor terrain.
+
+Implement reliable ground detection.
+
+Prevent the character from getting caught at transitions between two surfaces.
+
+Use appropriate step handling and slope limits.
+
+Avoid sudden changes in vertical position.
+
+### 1.5 Movement state recovery
+
+The character must never remain permanently trapped in an invalid movement state.
+
+Implement:
+
+- Reliable movement-state transitions.
+- Grounded-state recovery.
+- Stuck-state detection.
+- Invalid-velocity recovery.
+- Collision recovery.
+- Safe repositioning when genuinely necessary.
+
+If the player remains unable to move despite receiving movement input, diagnose the state and recover safely.
+
+Do not repeatedly teleport the player randomly.
+
+Do not reset their progress.
+
+### 1.6 Doorways, interiors and stairs
+
+Test character movement inside actual buildings.
+
+The player must:
+
+- Enter houses.
+- Exit houses.
+- Walk through doors.
+- Walk around furniture.
+- Climb stairs.
+- Move between floors.
+- Enter garages.
+- Walk through shopping malls.
+- Move around NPCs.
+
+Do not make doorways too narrow.
+
+Ensure stairs have correctly configured collision and navigation.
+
+### 1.7 Character animation and movement synchronisation
+
+The visible character must always correspond to the real movement controller.
+
+If the player is moving, the animation should reflect the movement.
+
+If the player is stationary, the character should transition naturally into idle.
+
+Fix:
+
+- Foot sliding.
+- Stiff arms.
+- Incorrect turning.
+- Sudden animation snapping.
+- Walking animation playing while stationary.
+- Running animation playing while stuck.
+- Character rotation conflicts.
+- Animation state loops that never finish.
+
+### 1.8 Mandatory movement tests
+
+Test these scenarios individually:
+
+1. Walk around an empty flat area.
+2. Walk across a street.
+3. Walk from the road onto a pavement.
+4. Walk through a house entrance.
+5. Walk around furniture.
+6. Walk up stairs.
+7. Walk down stairs.
+8. Walk across grass.
+9. Walk across sand.
+10. Walk around NPCs.
+11. Walk around vehicles.
+12. Walk through a shopping mall.
+13. Jump and land.
+14. Run and turn.
+15. Enter and exit a vehicle.
+16. Walk after exiting a vehicle.
+
+Repeat the tests multiple times.
+
+The character must remain responsive.
+
+Do not report that the issue is fixed until the actual application has been tested.
+
+==================================================
+PART 2 — COMPLETE WORLD ART DIRECTION
+==================================================
+
+The entire world needs a consistent, premium visual identity.
+
+The target is polished stylised realism.
+
+The world should look detailed, attractive, colourful without excessive saturation, visually rich and believable.
+
+Every object should have proper:
+
+- Geometry.
+- Shape.
+- Scale.
+- Materials.
+- Textures.
+- Lighting.
+- Shadows.
+- Surface detail.
+- Environmental integration.
+
+Avoid primitive placeholder objects.
+
+For example, a sofa should not simply be a rectangular block with four legs.
+
+It should have:
+
+- A carefully modelled frame.
+- Separate seat cushions.
+- Back cushions.
+- Slightly rounded edges.
+- Realistic fabric materials.
+- Visible stitching where appropriate.
+- Natural cushion compression.
+- Proper armrests.
+- Detailed legs.
+- Believable proportions.
+- Soft shadows beneath it.
+
+The same attention to detail must apply to every object in the world.
+
+Create detailed assets using the project's available technology. Use proper 3D models, suitable textures, procedural geometry and optimised materials.
+
+Do not pretend that a simple primitive is a premium asset.
+
+==================================================
+PART 3 — THE WORLD'S GEOGRAPHY AND SCALE
+==================================================
+
+Create a connected world with a major city as its central destination.
+
+The city must connect naturally to residential neighbourhoods, countryside, beaches, forests, mountains, lakes and smaller settlements.
+
+### 3.1 City skyline
+
+From a distant viewpoint, the city should display a recognisable skyline.
+
+Include:
+
+- Tall glass skyscrapers.
+- Medium-height office buildings.
+- Residential towers.
+- Hotels.
+- Shopping complexes.
+- Apartment buildings.
+- Rooftop structures.
+- Water tanks and ventilation units.
+- Balconies.
+- Exterior signage.
+- Rooftop gardens.
+- Construction cranes in designated construction areas.
+
+Every building must have a distinct silhouette.
+
+Avoid repeating the same rectangular building model across the entire skyline.
+
+Use varied heights, façades, colours and architectural styles.
+
+### 3.2 Streets and roads
+
+Roads must look like actual constructed roads.
+
+Create layered road surfaces with subtle asphalt variation, visible lane markings, pedestrian crossings, kerbs, drainage details, road signs and traffic lights.
+
+Pavements should use carefully arranged paving materials with realistic seams and occasional wear.
+
+Streetlights should have properly modelled poles, fixtures and light sources.
+
+Place benches, trees, rubbish bins, bus shelters and street signs in logical positions.
+
+Road intersections must be properly connected.
+
+Avoid roads passing through buildings or ending in random locations.
+
+### 3.3 Residential neighbourhoods
+
+Create peaceful neighbourhoods containing houses, apartment blocks, small gardens, driveways, local stores and parks.
+
+Give each house its own architecture.
+
+Use different roof styles, exterior materials, window arrangements, doors, balconies, gardens and fences.
+
+The neighbourhood should feel like people genuinely live there.
+
+### 3.4 Parks and public spaces
+
+Create landscaped parks with:
+
+- Carefully designed pathways.
+- Layered flower beds.
+- Different tree species.
+- Natural grass variation.
+- Benches.
+- Water fountains.
+- Play areas.
+- Decorative lamps.
+- Small bridges.
+- Ponds.
+- Gazebos.
+- Picnic areas.
+
+Every park should have its own layout and identity.
+
+==================================================
+PART 4 — PLAYER HOUSE: A REAL PREMIUM HOME
+==================================================
+
+Every new player must spawn inside their own personal house.
+
+The house must be enterable, furnished, functional and persistent.
+
+### 4.1 Exterior architecture
+
+Create a modern premium starter house.
+
+Its exterior should feature:
+
+- A carefully designed entrance.
+- A realistic roof with multiple architectural sections.
+- Large windows with glass reflections.
+- Detailed exterior walls.
+- Proper door frames.
+- A covered porch.
+- Outdoor lights.
+- A small landscaped garden.
+- A driveway.
+- A letterbox.
+- A visible house number.
+- A garage.
+- A proper pathway.
+
+The exterior should have a professionally designed architectural composition.
+
+Use a tasteful combination of plaster, stone, wood, glass and other suitable materials.
+
+Avoid a single flat material covering the entire building.
+
+### 4.2 Living room
+
+Create a large, comfortable living room.
+
+The sofa must have realistic proportions, a detailed frame, individual seat cushions, back cushions, soft fabric, visible stitching and natural-looking seams.
+
+Add a coffee table with a detailed surface, properly modelled legs and realistic material finish.
+
+The television should have a thin display frame, a reflective screen and a suitable stand or wall mount.
+
+Add:
+
+- Rugs with visible woven texture.
+- Curtains with natural folds.
+- Wall paintings.
+- Decorative shelves.
+- Indoor plants.
+- Floor lamps.
+- Ceiling lights.
+- Cushions.
+- Small decorative objects.
+
+The furniture should be positioned naturally.
+
+There must be enough space for the player to walk around it.
+
+### 4.3 Bedroom
+
+Create a detailed bedroom with:
+
+- A properly modelled bed frame.
+- A realistic mattress.
+- Layered bedsheets.
+- Pillows with natural volume.
+- A folded blanket.
+- A detailed wardrobe.
+- Bedside tables.
+- Lamps.
+- A mirror.
+- Curtains.
+- Wall decorations.
+- A realistic floor material.
+
+The room should feel like an actual home, not a showroom containing randomly placed objects.
+
+### 4.4 Kitchen
+
+Create a modern kitchen with individual cabinets, cabinet handles, countertops, backsplash tiles, a refrigerator with separate doors, sink, tap, stove, oven, cooking utensils and realistic appliances.
+
+Show proper separation between materials.
+
+For example, the countertop should not look like painted plastic.
+
+Use a believable stone or composite surface with subtle texture.
+
+Place objects logically.
+
+### 4.5 Bathroom
+
+Create detailed tiled walls, tiled flooring, a realistic shower area, glass partition where appropriate, sink, tap, mirror, toilet, towel rack and lighting.
+
+Give water-related objects suitable materials.
+
+### 4.6 Garage
+
+Create a usable garage with:
+
+- A realistic garage door.
+- Concrete flooring.
+- Wall lighting.
+- Storage shelves.
+- Tool cabinets.
+- Parking markings.
+- Vehicle interaction space.
+
+The player must be able to enter and exit naturally.
+
+### 4.7 House functionality
+
+Implement working interactions with supported objects.
+
+The player should be able to use the wardrobe, manage storage, customise furniture, enter the garage, open doors and manage the home.
+
+Save all house changes.
+
+==================================================
+PART 5 — MASSIVE PREMIUM SHOPPING MALL
+==================================================
+
+Build a huge shopping mall that feels like a major destination.
+
+### 5.1 Exterior
+
+The mall should have an impressive modern façade.
+
+Use large glass panels, architectural supports, entrance canopies, illuminated signs, landscaping, fountains and a spacious entrance plaza.
+
+The building should look like a real commercial complex.
+
+### 5.2 Interior atrium
+
+Create a large multi-storey atrium.
+
+From the ground floor, players should be able to see upper floors, balcony railings and shop entrances.
+
+Use realistic floor materials, glass railings, escalators, elevators, ceiling lights, hanging decorations, indoor plants, seating areas and information desks.
+
+Avoid a single empty rectangular room.
+
+### 5.3 Fashion stores
+
+Create clothing stores with individual display areas, mannequins wearing different outfits, clothing racks, folded garments, shelves, mirrors, fitting rooms and cashier counters.
+
+Clothes should have believable fabric folds, stitching, different materials and proper garment silhouettes.
+
+Players should be able to preview clothing on their actual character.
+
+### 5.4 Electronics store
+
+Display electronic products on proper stands and counters.
+
+Include phones, computers, laptops, televisions, headphones, speakers, cameras and gaming accessories.
+
+Each product should have a recognisable design, appropriate screen materials, ports and surface details.
+
+### 5.5 Furniture showroom
+
+Create different staged rooms inside the showroom.
+
+Show complete furniture arrangements rather than isolated objects.
+
+Include living room sets, bedroom sets, dining tables, wardrobes, lighting and decorative accessories.
+
+Players should be able to purchase furniture and place it inside their house.
+
+### 5.6 Supermarket
+
+Create a proper supermarket with:
+
+- Long shelving units.
+- Individual products.
+- Refrigerated displays.
+- Fruit and vegetable sections.
+- Shopping baskets.
+- Shopping carts.
+- Checkout counters.
+- Cashier NPCs.
+- Product signs.
+- Price labels.
+
+Products should be visibly arranged on shelves.
+
+The supermarket must feel stocked and active.
+
+### 5.7 Shopping mechanics
+
+The player should physically approach products, inspect them, view the price, preview where appropriate, purchase them and see the purchased items appear in their inventory or property.
+
+Purchases must update the player's saved wallet.
+
+==================================================
+PART 6 — VEHICLES AND DRIVING
+==================================================
+
+Create a premium vehicle collection with original designs.
+
+Include compact cars, sedans, SUVs, sports cars, electric vehicles, motorcycles, scooters, bicycles, buses, delivery vans, trucks and boats.
+
+### 6.1 Vehicle modelling
+
+Each vehicle must include:
+
+- Proper body geometry.
+- Detailed body panels.
+- Realistic proportions.
+- Separate doors.
+- Windows.
+- Wheels.
+- Tyres.
+- Rims.
+- Headlights.
+- Tail lights.
+- Mirrors.
+- Bumpers.
+- Grilles.
+- Number plates.
+- Interior seats.
+- Dashboard.
+- Steering wheel.
+
+Use suitable paint materials with controlled reflections.
+
+Wheels must rotate correctly.
+
+Vehicle lights must work.
+
+### 6.2 Driving
+
+Implement smooth acceleration, braking, steering, reversing, collisions, camera follow, parking, entering and exiting.
+
+The vehicle must not move like a rigid box sliding across the road.
+
+Use appropriate physics and handling for each vehicle category.
+
+### 6.3 Ownership
+
+Players should own their purchased vehicles.
+
+Provide a garage with vehicle selection, parking, colour customisation and saved vehicle state.
+
+==================================================
+PART 7 — CHARACTER QUALITY AND CUSTOMISATION
+==================================================
+
+Create premium stylised-realistic human characters.
+
+Do not use low-quality placeholder models.
+
+The character should have a properly proportioned body, detailed face, realistic hair geometry, eyebrows, expressive eyes, detailed hands, suitable skin materials and high-quality clothing.
+
+Clothing should have proper garment shapes, seams, folds and material variation.
+
+Provide character customisation for:
+
+- Hairstyles.
+- Hair colours.
+- Outfits.
+- Shirts.
+- Trousers.
+- Jackets.
+- Shoes.
+- Accessories.
+- Bags.
+- Colours.
+
+Create a real-time 3D character preview.
+
+### 7.1 Animations
+
+Create polished animations for:
+
+- Idle.
+- Walking.
+- Running.
+- Turning.
+- Jumping.
+- Landing.
+- Sitting.
+- Standing.
+- Opening doors.
+- Shopping.
+- Interacting.
+- Driving.
+- Exiting vehicles.
+- Climbing stairs.
+
+Transitions must be smooth.
+
+Avoid stiff poses, snapping, foot sliding and incorrect animation blending.
+
+==================================================
+PART 8 — COMPLETE BUILDING AND INTERIOR DESIGN SYSTEM
+==================================================
+
+Create an actual construction system.
+
+The player should be able to create and customise spaces.
+
+Provide:
+
+- Foundations.
+- Floors.
+- Walls.
+- Windows.
+- Doors.
+- Roofs.
+- Stairs.
+- Railings.
+- Balconies.
+- Fences.
+- Gates.
+- Furniture.
+- Decorations.
+
+Each component should be a properly modelled asset with accurate dimensions and suitable materials.
+
+### Placement system
+
+Show a transparent placement preview.
+
+The preview should follow the intended placement location.
+
+Use snapping and alignment.
+
+Allow:
+
+- Place.
+- Rotate.
+- Move.
+- Duplicate.
+- Delete.
+- Undo.
+- Redo.
+
+Prevent objects from randomly floating, intersecting walls or being placed through other objects.
+
+Save all construction changes.
+
+==================================================
+PART 9 — NPC CIVILIZATION AND WORLD ACTIVITY
+==================================================
+
+Create a believable population.
+
+NPCs must have varied faces, hairstyles, outfits and animations.
+
+Create different professions:
+
+- Shopkeepers.
+- Customers.
+- Restaurant workers.
+- Drivers.
+- Office workers.
+- Gardeners.
+- Mechanics.
+- Delivery workers.
+- Security staff.
+- Park visitors.
+
+NPCs should follow daily schedules.
+
+They should walk along sensible paths, enter appropriate buildings, sit on benches, visit stores and interact with their environment.
+
+Create a reliable interaction system with dialogue, directions, jobs and purchases.
+
+Use intelligent distance-based simulation so the world remains active without overwhelming performance.
+
+==================================================
+PART 10 — ACTIVITIES AND VIRTUAL LIFE
+==================================================
+
+Provide meaningful activities:
+
+- Car racing.
+- Cycling.
+- Football.
+- Basketball.
+- Tennis.
+- Bowling.
+- Swimming.
+- Fishing.
+- Cooking.
+- Gardening.
+- Delivery work.
+- Shopping.
+- Photography.
+- Exploration.
+- Arcade games.
+- Cinema.
+- Community events.
+
+Every activity must have a proper environment, controls, gameplay, feedback and completion state.
+
+Do not display unavailable activities as functioning features.
+
+==================================================
+PART 11 — ENVIRONMENTAL DETAIL
+==================================================
+
+Build forests, mountains, lakes, rivers, beaches, villages, farms and countryside.
+
+Trees should have detailed trunks, branches, leaf clusters, variation in height and believable foliage density.
+
+Grass should have varied tones and natural distribution.
+
+Rocks should have irregular geometry, surface variation and believable placement.
+
+Mountains should have layered silhouettes, realistic slopes and detailed rock and vegetation transitions.
+
+Beaches should contain believable sand, shorelines, coastal vegetation, water transitions and suitable environmental props.
+
+Rivers should follow natural terrain.
+
+Avoid repetitive procedural patterns that make the world look artificial.
+
+==================================================
+PART 12 — LIGHTING, MATERIALS AND ATMOSPHERE
+==================================================
+
+Use a coherent lighting pipeline.
+
+Create:
+
+- Natural daylight.
+- Warm sunrise.
+- Golden sunset.
+- Blue-toned night ambience.
+- Streetlights.
+- Interior lighting.
+- Shop lighting.
+- Vehicle headlights.
+- Environmental reflections.
+
+Materials must react appropriately to lighting.
+
+Fabric should look like fabric.
+
+Wood should have grain and variation.
+
+Metal should have appropriate reflectivity.
+
+Glass should have transparency and controlled reflections.
+
+Stone should have natural surface detail.
+
+Concrete should have subtle roughness and variation.
+
+Avoid making every material shiny.
+
+==================================================
+PART 13 — UI, MAP, MONEY AND INVENTORY
+==================================================
+
+Create a consistent premium interface.
+
+The HUD should show essential information without covering the game.
+
+Provide:
+
+- Player profile.
+- Wallet.
+- Inventory.
+- Character.
+- House.
+- Garage.
+- Map.
+- Shopping.
+- Activities.
+- Settings.
+
+The map should show actual locations and provide road-based navigation.
+
+The wallet should track saved transactions.
+
+The inventory should show owned items.
+
+All interface buttons must perform real actions.
+
+==================================================
+PART 14 — SAVE SYSTEM AND PLAYER OWNERSHIP
+==================================================
+
+Save:
+
+- Player appearance.
+- House.
+- Furniture.
+- Construction.
+- Money.
+- Transactions.
+- Vehicles.
+- Inventory.
+- Progress.
+- Settings.
+- Last safe location.
+
+Use the existing backend where appropriate.
+
+Protect player-owned data.
+
+Do not allow one player to modify another player's property without permission.
+
+Handle saving and loading failures safely.
+
+==================================================
+PART 15 — MULTIPLAYER-READY WORLD
+==================================================
+
+Prepare the architecture for a shared social world.
+
+Support real player identities, home visits, public meeting spaces, shared activities and property permissions when multiplayer infrastructure is available.
+
+Do not simulate real multiplayer using fake NPCs.
+
+Do not claim multiplayer is complete until real networked functionality is implemented and tested.
+
+==================================================
+PART 16 — PERFORMANCE AND FREEZING PREVENTION
+==================================================
+
+The world must remain responsive.
+
+Inspect rendering, physics, animation, NPC updates, memory, asset loading and game-loop scheduling.
+
+Use appropriate:
+
+- Level of detail.
+- Frustum culling.
+- Instancing.
+- Asset streaming.
+- Texture optimisation.
+- Efficient shadows.
+- Collision simplification.
+- Controlled NPC simulation.
+- Memory management.
+- Resource disposal.
+- Frame-time monitoring.
+
+Provide graphics settings for Low, Medium, High and Ultra where supported.
+
+Aim for 60 FPS where the hardware allows it, but measure actual performance.
+
+Do not create a huge world that causes the game to freeze.
+
+==================================================
+PART 17 — DEVELOPMENT PROCESS
+==================================================
+
+Do not implement this entire specification through uncontrolled simultaneous changes.
+
+First inspect the existing codebase.
+
+Identify the actual game engine, rendering technology, movement controller, physics implementation, asset pipeline, backend and current bugs.
+
+Then implement in this order:
+
+PHASE 1: Fix character movement, collision, camera, animation and freezing.
+
+PHASE 2: Upgrade the character and create the detailed starter house.
+
+PHASE 3: Build the first premium residential neighbourhood.
+
+PHASE 4: Build the main shopping mall and working stores.
+
+PHASE 5: Implement money, inventory, purchases and property ownership.
+
+PHASE 6: Implement vehicles and driving.
+
+PHASE 7: Implement the construction and interior design system.
+
+PHASE 8: Implement NPC routines and activities.
+
+PHASE 9: Expand the connected world.
+
+PHASE 10: Add advanced polish, optimisation and social systems.
+
+After every phase:
+
+- Run the actual project.
+- Test real player movement.
+- Test all newly implemented interactions.
+- Check the console and runtime errors.
+- Check performance.
+- Fix regressions.
+- Confirm persistence.
+- Report completed and incomplete features honestly.
+
+Do not move to the next major phase while critical bugs remain.
+
+==================================================
+PART 18 — STRICT QUALITY REQUIREMENTS
+==================================================
+
+Never use a simple cube as a finished premium sofa.
+
+Never use a flat rectangle as a finished premium building.
+
+Never use a static image to represent a functioning 3D environment.
+
+Never create empty rooms and call them furnished interiors.
+
+Never create vehicles that cannot be driven.
+
+Never create houses that cannot be entered.
+
+Never create shops that cannot sell products.
+
+Never create NPCs that all stand motionless.
+
+Never create building buttons that do not place objects.
+
+Never create fake money transactions.
+
+Never leave the character stuck.
+
+Never sacrifice performance to add unnecessary decorative objects.
+
+Never delete working features without a valid technical reason.
+
+Never claim that a feature is finished without testing it.
+
+If suitable 3D assets are missing, identify what is missing and use the best available asset pipeline. Do not disguise low-quality placeholders as final assets.
+
+==================================================
+FINAL EXPERIENCE
+==================================================
+
+Imagine a player entering ZYNORA WORLD.
+
+They appear inside their own beautiful, fully furnished house.
+
+Morning sunlight enters through the windows.
+
+They walk across a detailed bedroom floor, leave the room, enter the living room and walk through the front door.
+
+Outside, there is a carefully landscaped neighbourhood with other houses, pedestrians, parked vehicles and a connected road.
+
+They enter their car and drive towards a massive shopping mall.
+
+The city has tall buildings, detailed roads, moving traffic, active pedestrians, shops, restaurants, parks and beautiful public spaces.
+
+They park their car, enter the mall, explore its different floors, visit a fashion store and purchase new clothing.
+
+They return home, change their outfit, buy furniture and customise their living room.
+
+Later, they explore other parts of the world, participate in activities, meet other players and continue building their virtual life.
+
+When they return the next day, their property, vehicles, purchases and progress remain saved.
+
+THIS IS THE STANDARD OF EXPERIENCE ZYNORA WORLD MUST WORK TOWARDS.
+
+Do not merely make the world bigger.
+
+Make it more detailed, more interactive, more beautiful, more responsive, more believable and more enjoyable.
+
+**TRANSFORM ZYNORA WORLD INTO A COMPLETE PREMIUM VIRTUAL-LIFE UNIVERSE.**

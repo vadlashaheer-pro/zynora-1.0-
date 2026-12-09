@@ -1,0 +1,1106 @@
+# ZYNORA — THE ULTIMATE LIVING VIRTUAL WORLD
+## MASTER PROMPT: COMPLETE 3D WORLD TRANSFORMATION
+### Project: ZYNORA
+### Development objective: Build a premium, persistent, immersive virtual universe.
+
+You are the lead world architect, senior 3D game developer, gameplay engineer, simulation designer, AI systems developer, multiplayer architect and technical director responsible for transforming the existing ZYNORA project.
+
+Your assignment is to fundamentally transform the existing 3D world.
+
+This is NOT a request to create a small game, a simple 3D map, a static environment, a website with a 3D background or a collection of decorative objects.
+
+ZYNORA is intended to be a persistent virtual world where people can live, explore, socialize, create, build, work, trade, travel, discover and experience an evolving civilization.
+
+The world must feel alive.
+
+People should be able to enter ZYNORA and have freedom to decide what they want to do. They should not be forced into missions, battles or repetitive objectives.
+
+The world should have its own geography, civilization, economy, nature, architecture, transportation, history, culture, weather, wildlife, inhabitants and social systems.
+
+Use the environmental richness and freedom of major open-world experiences as inspiration, but create a distinctive ZYNORA identity. Do not copy another game's maps, characters, branding or assets.
+
+==================================================
+PART 1 — FIRST INSPECT THE EXISTING PROJECT
+==================================================
+
+Before making changes, carefully inspect the entire existing project.
+
+Understand:
+
+- Current 3D rendering engine.
+- Existing world and terrain.
+- Player controller.
+- Camera system.
+- Character models.
+- Existing environments.
+- Current world coordinates.
+- Existing map and navigation.
+- Existing inventory and crafting.
+- Existing AI and NPC systems.
+- Existing multiplayer architecture.
+- Database and persistence.
+- Existing UI and menus.
+- Asset loading and storage.
+- Performance and technical limitations.
+
+Create an internal implementation plan based on the actual project.
+
+IMPORTANT RULES:
+
+1. Preserve the existing ZYNORA identity and useful working features.
+2. Do not delete working features without a necessary reason.
+3. Do not replace the actual 3D world with a collection of images.
+4. Do not create fake interactive buttons.
+5. Do not claim that a feature is complete when it is only a visual mockup.
+6. Do not create disconnected systems that cannot communicate.
+7. Do not generate an entirely new project while ignoring the existing one.
+8. Implement changes in stages and test them.
+
+If a feature needs infrastructure that does not exist, explain what is missing and implement a genuine working foundation.
+
+==================================================
+PART 2 — THE ENTIRE WORLD AND GEOGRAPHY
+==================================================
+
+Transform the world into a huge, interconnected environment with diverse geographical regions.
+
+The world should not look like one repeated landscape.
+
+Create a carefully designed world with the following regions.
+
+A. MODERN METROPOLITAN CITIES
+
+Create large, detailed cities containing:
+
+- Downtown districts.
+- Residential neighborhoods.
+- Commercial districts.
+- Industrial zones.
+- Financial districts.
+- Shopping streets.
+- Entertainment districts.
+- Parks and public spaces.
+- Waterfront areas.
+- Airports and railway stations.
+- Sports stadiums.
+- Universities and educational areas.
+- Hospitals and public services.
+- Apartment complexes.
+- Luxury neighborhoods.
+- Suburban communities.
+
+Each city should have its own identity.
+
+Buildings should have different shapes, materials, architecture, interiors and purposes.
+
+Avoid repeating the same building model throughout the city.
+
+Create recognizable landmarks and memorable locations.
+
+B. VILLAGES AND COUNTRYSIDE
+
+Create peaceful settlements with:
+
+- Traditional houses.
+- Farms.
+- Fields and gardens.
+- Small shops.
+- Village markets.
+- Roads and pathways.
+- Barns and storage buildings.
+- Windmills.
+- Wells and water sources.
+- Community gathering spaces.
+- Forests surrounding settlements.
+- Rivers and bridges.
+
+Villages should feel inhabited, with people carrying out everyday activities.
+
+C. FORESTS AND JUNGLES
+
+Create dense natural environments containing:
+
+- Different species of trees.
+- Tall grass.
+- Flowers and bushes.
+- Fallen logs.
+- Rocks.
+- Waterfalls.
+- Rivers.
+- Natural clearings.
+- Wildlife habitats.
+- Hidden caves.
+- Small settlements.
+- Ancient ruins.
+- Secret locations.
+
+Use natural variation in vegetation, terrain, density and lighting.
+
+D. MOUNTAINS AND SNOW REGIONS
+
+Include:
+
+- Mountain ranges.
+- Snow-covered peaks.
+- Valleys.
+- Cliffs.
+- Caves.
+- Frozen lakes.
+- Ski settlements.
+- Mountain roads.
+- Waterfalls.
+- Scenic viewpoints.
+- Wildlife habitats.
+- Remote shelters.
+
+E. DESERTS AND DRY REGIONS
+
+Include:
+
+- Sand dunes.
+- Rocky deserts.
+- Oases.
+- Desert settlements.
+- Ancient structures.
+- Desert plants.
+- Unique animals.
+- Hidden underground locations.
+- Different rock formations.
+
+F. OCEANS AND ISLANDS
+
+Create a detailed water environment containing:
+
+- Large oceans.
+- Beaches.
+- Islands.
+- Coral reefs.
+- Rivers.
+- Lakes.
+- Harbors.
+- Ports.
+- Underwater environments.
+- Fish and marine animals.
+- Boats and ships.
+- Coastal settlements.
+- Underwater discoveries.
+
+Water must look and behave naturally.
+
+G. FANTASY REGIONS
+
+Create separate fantasy environments with:
+
+- Magical forests.
+- Ancient kingdoms.
+- Castles.
+- Floating islands.
+- Mystical mountains.
+- Ancient temples.
+- Dragon habitats.
+- Magical lakes.
+- Mysterious caves.
+- Fantasy settlements.
+- Portals and hidden dimensions.
+
+Fantasy areas must blend naturally into ZYNORA's larger world design without making the entire world look cartoonish.
+
+==================================================
+PART 3 — PREMIUM ENVIRONMENT AND GRAPHICS
+==================================================
+
+The world must have a carefully developed visual identity.
+
+Create a premium environment using:
+
+- High-quality terrain materials.
+- Detailed buildings.
+- Realistic or artistically coherent materials.
+- Natural lighting.
+- Dynamic shadows.
+- Ambient occlusion where supported.
+- Reflections where practical.
+- Detailed water.
+- Volumetric atmosphere where supported.
+- Natural vegetation.
+- Realistic environmental effects.
+- High-quality sky and clouds.
+- Atmospheric fog.
+- Day and night lighting.
+- Detailed interiors.
+
+Use a consistent art direction.
+
+The modern world should feel believable and immersive. Fantasy environments should feel magical and visually distinctive.
+
+Do not confuse premium quality with simply adding more objects.
+
+Every environment should have a visual purpose, coherent composition and meaningful detail.
+
+Create distant scenery and recognizable silhouettes so the world feels much larger than the immediate area.
+
+Use optimized level of detail, asset instancing, occlusion and region-based loading.
+
+The world must remain responsive.
+
+==================================================
+PART 4 — COMPLETE BUILDING AND INTERIOR SYSTEM
+==================================================
+
+Buildings must not be empty decorative boxes.
+
+Create functional buildings with actual interiors.
+
+Include:
+
+- Houses.
+- Apartments.
+- Restaurants.
+- Cafés.
+- Grocery stores.
+- Supermarkets.
+- Shopping malls.
+- Hospitals.
+- Schools.
+- Universities.
+- Offices.
+- Hotels.
+- Libraries.
+- Factories.
+- Workshops.
+- Garages.
+- Airports.
+- Railway stations.
+- Community centers.
+- Fantasy castles.
+- Temples.
+- Inns and taverns.
+
+For supported buildings:
+
+- Create entrances and exits.
+- Allow players to open doors.
+- Make interiors accessible.
+- Add furniture and usable objects.
+- Add lighting.
+- Add NPC occupants.
+- Give buildings actual purposes.
+- Connect relevant services to the world economy.
+
+Create interiors with different layouts.
+
+A restaurant should have tables, a kitchen, customers and staff.
+
+A supermarket should have shelves, products, checkout areas and shopkeepers.
+
+A house should have living spaces, bedrooms, kitchens and bathrooms.
+
+An office should have workspaces, meeting rooms and employees.
+
+Do not use the same generic interior for every building.
+
+==================================================
+PART 5 — LIVING HUMAN CIVILIZATION
+==================================================
+
+Create a believable population of NPCs.
+
+NPCs must have individual appearances, personalities, activities and behaviors.
+
+Create different professions:
+
+- Shopkeepers.
+- Chefs.
+- Farmers.
+- Builders.
+- Mechanics.
+- Teachers.
+- Doctors.
+- Artists.
+- Musicians.
+- Drivers.
+- Office workers.
+- Researchers.
+- Shop assistants.
+- Tour guides.
+- Delivery workers.
+- Guards.
+- Entertainers.
+- Traders.
+
+Give NPCs daily routines.
+
+For example:
+
+A shopkeeper opens a shop, serves customers, manages products and closes the shop.
+
+A farmer works on the farm, takes care of crops and animals, and visits the village.
+
+A student visits educational locations and interacts with classmates.
+
+A chef prepares food and serves customers.
+
+A mechanic works in a garage and helps maintain vehicles.
+
+NPCs should:
+
+- Walk naturally.
+- Use appropriate animations.
+- Avoid obstacles.
+- Navigate roads and buildings.
+- Interact with objects.
+- Talk to one another.
+- Respond to nearby events.
+- React appropriately to the player.
+- Follow routines.
+- Have different movement patterns.
+- Remember relevant interactions where appropriate.
+
+Do not make every NPC stand in one place.
+
+Create believable population density based on the location.
+
+A city center should feel busier than a remote mountain village.
+
+==================================================
+PART 6 — ANIMALS AND COMPLETE ECOSYSTEM
+==================================================
+
+Create a living ecosystem.
+
+DOMESTIC ANIMALS:
+
+- Dogs.
+- Cats.
+- Horses.
+- Cows.
+- Sheep.
+- Goats.
+- Chickens.
+- Ducks.
+- Rabbits.
+
+WILDLIFE:
+
+- Deer.
+- Foxes.
+- Wolves.
+- Bears.
+- Elephants.
+- Monkeys.
+- Birds.
+- Insects.
+- Reptiles.
+
+MARINE LIFE:
+
+- Fish.
+- Dolphins.
+- Turtles.
+- Whales.
+- Crabs.
+- Other marine creatures.
+
+Create animal behaviors:
+
+- Walking.
+- Running.
+- Resting.
+- Eating.
+- Drinking.
+- Swimming.
+- Flying.
+- Exploring.
+- Socializing.
+- Seeking shelter.
+- Responding to environmental changes.
+
+Animals should have appropriate habitats.
+
+Do not place every animal randomly throughout the world.
+
+Create food, habitat and behavior systems that are believable and optimized.
+
+PETS:
+
+Allow players to interact with suitable pets.
+
+Support:
+
+- Pet ownership.
+- Naming.
+- Feeding.
+- Grooming.
+- Playing.
+- Companionship.
+- Pet homes.
+- Basic training and commands.
+
+==================================================
+PART 7 — DRAGONS AND MAGICAL CREATURES
+==================================================
+
+ZYNORA must also have an original fantasy ecosystem.
+
+Create:
+
+- Dragons.
+- Unicorns.
+- Phoenix-like creatures.
+- Magical forest animals.
+- Ancient guardians.
+- Mythical birds.
+- Fantasy aquatic creatures.
+- Rare magical beings.
+
+Dragons should have distinct appearances, habitats and personalities.
+
+They should not all behave identically.
+
+Implement appropriate movement, flying, landing, resting, environmental reactions and interactions.
+
+Create magical environments with:
+
+- Glowing plants.
+- Ancient trees.
+- Magical crystals.
+- Floating islands.
+- Ancient ruins.
+- Hidden temples.
+- Mysterious portals.
+- Rare artifacts.
+
+Magic must be part of the world rather than just a visual effect.
+
+==================================================
+PART 8 — PLAYER CHARACTER AND FREEDOM
+==================================================
+
+Create a professional player controller.
+
+Support:
+
+- Walking.
+- Running.
+- Sprinting.
+- Jumping.
+- Crouching.
+- Swimming.
+- Climbing where supported.
+- Sitting.
+- Sleeping.
+- Interacting.
+- Picking up objects.
+- Carrying suitable objects.
+- Entering and exiting vehicles.
+- Entering buildings.
+
+Improve:
+
+- Character animations.
+- Movement transitions.
+- Camera behavior.
+- Character rotation.
+- Collision detection.
+- Ground detection.
+- Interaction feedback.
+
+Support first-person and third-person camera options where technically feasible.
+
+The player should not feel like a floating object moving through a map.
+
+Character animations should be appropriate to the environment and activity.
+
+Create avatar customization:
+
+- Face.
+- Hair.
+- Clothing.
+- Accessories.
+- Footwear.
+- Outfits.
+- Emotes.
+- Appearance presets.
+
+==================================================
+PART 9 — TRANSPORTATION AND VEHICLES
+==================================================
+
+Create a transportation ecosystem.
+
+GROUND:
+
+- Cars.
+- Motorcycles.
+- Bicycles.
+- Buses.
+- Trucks.
+- Trains.
+- Metro systems.
+
+WATER:
+
+- Boats.
+- Ships.
+- Other suitable water transportation.
+
+AIR:
+
+- Aircraft.
+- Helicopters.
+- Fantasy flying mounts.
+
+Implement:
+
+- Vehicle entry and exit.
+- Vehicle control.
+- Acceleration.
+- Braking.
+- Steering.
+- Collision.
+- Parking.
+- Vehicle ownership.
+- Garages.
+- Customization.
+- Public transportation systems.
+
+Vehicles must be usable, not merely displayed.
+
+Create traffic behavior and road navigation where appropriate.
+
+NPC vehicles should follow traffic rules and respond to obstacles.
+
+==================================================
+PART 10 — BUILDING, CRAFTING AND PLAYER CREATION
+==================================================
+
+Give players the ability to shape their surroundings.
+
+BUILDING:
+
+- Build houses.
+- Construct workshops.
+- Create gardens.
+- Place furniture.
+- Design interiors.
+- Build farms.
+- Construct community buildings.
+- Create custom spaces.
+
+CRAFTING:
+
+- Collect materials.
+- Process resources.
+- Discover recipes.
+- Create furniture.
+- Make decorations.
+- Create tools.
+- Manufacture products.
+- Design clothing.
+- Create equipment.
+
+Create a proper placement system with:
+
+- Grid and free placement options.
+- Rotation.
+- Object movement.
+- Placement previews.
+- Collision checks.
+- Resource requirements.
+- Saving and loading.
+
+Support creative freedom while maintaining performance and world consistency.
+
+==================================================
+PART 11 — COMPLETE ECONOMY AND BUSINESS SYSTEM
+==================================================
+
+Create a working virtual economy.
+
+Players should be able to:
+
+- Earn virtual currency.
+- Purchase products.
+- Sell products.
+- Trade resources.
+- Own properties.
+- Start businesses.
+- Manage shops.
+- Employ other players where supported.
+- Manufacture products.
+- Farm resources.
+- Manage inventories.
+- Participate in markets.
+
+Businesses should have functional inventories and transactions.
+
+Create different business types:
+
+- Restaurants.
+- Cafés.
+- Grocery stores.
+- Clothing stores.
+- Furniture stores.
+- Vehicle dealerships.
+- Workshops.
+- Farms.
+- Hotels.
+- Entertainment businesses.
+
+Use server-authoritative validation for multiplayer economic transactions.
+
+Do not allow client-side manipulation of currency or ownership.
+
+==================================================
+PART 12 — FOOD, COOKING AND EVERYDAY ACTIVITIES
+==================================================
+
+Create a detailed everyday life system.
+
+Players should be able to:
+
+- Visit restaurants.
+- Order food.
+- Cook in kitchens.
+- Buy groceries.
+- Grow vegetables.
+- Harvest crops.
+- Prepare recipes.
+- Serve food.
+- Visit cafés.
+- Eat together.
+- Participate in festivals.
+
+Create ingredients and recipes that work with the crafting and economy systems.
+
+Include everyday interactions:
+
+- Sitting.
+- Reading.
+- Watching performances.
+- Taking photographs.
+- Listening to music.
+- Fishing.
+- Gardening.
+- Sports.
+- Exploring.
+- Socializing.
+
+These activities should be optional and enjoyable.
+
+==================================================
+PART 13 — WEATHER, TIME AND WORLD SIMULATION
+==================================================
+
+Create a complete environmental simulation.
+
+TIME:
+
+- Sunrise.
+- Morning.
+- Afternoon.
+- Sunset.
+- Night.
+- Changing moonlight.
+- Stars.
+
+WEATHER:
+
+- Clear skies.
+- Clouds.
+- Rain.
+- Heavy rain.
+- Thunderstorms.
+- Fog.
+- Wind.
+- Snow.
+- Sandstorms in appropriate regions.
+
+SEASONS:
+
+- Spring.
+- Summer.
+- Autumn.
+- Winter.
+
+Environmental systems should influence:
+
+- Lighting.
+- Visibility.
+- Vegetation.
+- NPC routines.
+- Animal behavior.
+- Outdoor activities.
+- Sound.
+- Water and terrain appearance.
+
+Make the world change over time.
+
+Avoid sudden visual transitions.
+
+==================================================
+PART 14 — MAP, GPS AND WORLD NAVIGATION
+==================================================
+
+Build a complete interactive map connected to actual world coordinates.
+
+Players should be able to:
+
+- Open the world map.
+- Search locations.
+- Zoom and pan.
+- Find cities and villages.
+- Discover landmarks.
+- Find businesses.
+- Find friends who have shared their locations.
+- Save favorite destinations.
+- View recent destinations.
+
+When selecting a destination:
+
+1. Read the player's actual location.
+2. Read the destination's actual world coordinates.
+3. Calculate a valid route.
+4. Draw the route on the map.
+5. Show a navigation marker in the 3D world.
+6. Display distance and estimated travel time.
+7. Recalculate if the player changes direction.
+
+Support walking, driving, boating and flying routes where appropriate.
+
+Do not draw fake routes that do not match the terrain and navigation network.
+
+==================================================
+PART 15 — SOCIAL LIFE AND MULTIPLAYER CIVILIZATION
+==================================================
+
+Make ZYNORA a shared virtual world.
+
+Players should be able to:
+
+- Meet each other.
+- Communicate using safe social tools.
+- Make friends.
+- Create groups.
+- Visit friends' homes with permission.
+- Trade.
+- Build together.
+- Organize community events.
+- Participate in activities.
+- Create communities.
+- Share creations.
+
+Implement privacy controls.
+
+Players must have control over:
+
+- Who can visit their properties.
+- Who can see their location.
+- Who can interact with them.
+- Who can contact them.
+- Who can access shared creations.
+
+Create moderation, reporting, blocking and abuse-prevention systems.
+
+Do not expose private player information.
+
+==================================================
+PART 16 — ENTERTAINMENT AND WORLD EVENTS
+==================================================
+
+Make the world interesting without forcing players into traditional game missions.
+
+Create:
+
+- Music festivals.
+- Community celebrations.
+- Racing events.
+- Sports competitions.
+- Seasonal festivals.
+- Market days.
+- Art exhibitions.
+- Concert venues.
+- Photography challenges.
+- Exploration discoveries.
+- Treasure hunts.
+- Community building events.
+- Fantasy world celebrations.
+
+Events should have different schedules, environments and activities.
+
+==================================================
+PART 17 — ADVANCED AI AND AETHER
+==================================================
+
+Prepare the world for intelligent AI integration.
+
+NPCs should have structured behavior systems and optional conversational AI.
+
+AI characters should:
+
+- Understand their role.
+- Respond appropriately.
+- Know relevant local information.
+- Remember appropriate interactions.
+- Respect their world rules.
+- Avoid behaving randomly or inconsistently.
+
+Integrate AETHER, ZYNORA's AI pet concept, where the existing project supports it.
+
+AETHER should be able to:
+
+- Accompany its owner.
+- Move through the world.
+- Interact with suitable objects.
+- React to its surroundings.
+- Visit its home.
+- Develop a recognizable personality.
+- Participate in suitable activities.
+
+Do not fake intelligence with random dialogue.
+
+Use a defined behavior system, and use external AI services only when properly configured.
+
+==================================================
+PART 18 — PREMIUM AUDIO AND ATMOSPHERE
+==================================================
+
+Create a rich audio environment.
+
+Include:
+
+- City ambience.
+- Traffic sounds.
+- Birds.
+- Wind.
+- Water.
+- Rain.
+- Forest ambience.
+- Market sounds.
+- Restaurant ambience.
+- Footsteps.
+- Doors.
+- Vehicle sounds.
+- Animal sounds.
+- Interior acoustics.
+- Location-specific music.
+- Fantasy environmental audio.
+
+Use spatial audio where supported.
+
+Audio should change naturally as players move between environments.
+
+==================================================
+PART 19 — PERSISTENT WORLD
+==================================================
+
+ZYNORA must preserve important world information.
+
+Persist:
+
+- Player identity and avatar.
+- Player location.
+- Properties.
+- Inventory.
+- Currency.
+- Businesses.
+- Created structures.
+- Customizations.
+- Friend relationships.
+- Discoveries.
+- Progress.
+- Relevant world events.
+
+Use a suitable backend and database.
+
+Implement secure server-side validation.
+
+Create appropriate saving and recovery behavior.
+
+The world should not reset every time a player refreshes or leaves.
+
+For multiplayer, synchronize shared world state and prevent conflicting edits.
+
+==================================================
+PART 20 — WORLD DESIGN AND QUALITY
+==================================================
+
+Every region must have:
+
+- A recognizable identity.
+- A meaningful layout.
+- Interesting landmarks.
+- Distinct architecture.
+- Appropriate inhabitants.
+- Activities.
+- Natural transitions.
+- Discoverable details.
+
+Avoid:
+
+- Repeated buildings.
+- Empty streets.
+- Floating objects.
+- Static NPCs everywhere.
+- Repeated animations.
+- Empty interiors.
+- Fake interactions.
+- Huge lifeless areas.
+- Randomly scattered objects.
+- Unnecessary loading screens.
+
+The world should reward curiosity.
+
+Players should constantly be able to notice something interesting in their surroundings.
+
+==================================================
+PART 21 — TECHNICAL ARCHITECTURE AND PERFORMANCE
+==================================================
+
+Inspect the actual technology stack before implementation.
+
+Use the existing architecture where possible.
+
+If the project uses a browser-based 3D engine:
+
+- Organize the world into regions.
+- Use efficient scene management.
+- Implement level-of-detail systems.
+- Use instancing for repeated objects.
+- Optimize texture sizes.
+- Load assets progressively.
+- Use collision systems efficiently.
+- Avoid excessive NPC updates.
+- Implement distance-based simulation.
+- Use spatial partitioning.
+- Avoid unnecessary memory allocations.
+- Support appropriate graphics quality settings.
+
+For large worlds, use region-based streaming instead of loading every object at once.
+
+For multiplayer, use authoritative server logic for important shared state.
+
+Do not attempt to simulate every NPC and animal at maximum detail all the time.
+
+Use distance-based and importance-based simulation.
+
+Maintain smooth performance on supported devices.
+
+==================================================
+PART 22 — DEVELOPMENT EXECUTION PLAN
+==================================================
+
+Do not try to create all systems in one untested operation.
+
+Implement in the following stages.
+
+STAGE 1:
+World architecture, terrain, geographical regions, lighting and player controller.
+
+STAGE 2:
+Cities, villages, roads, buildings and functional interiors.
+
+STAGE 3:
+NPCs, daily routines, animals, vegetation and environmental simulation.
+
+STAGE 4:
+Vehicles, transportation and navigation.
+
+STAGE 5:
+Building, crafting, inventory and player creation.
+
+STAGE 6:
+Economy, businesses, shops and trading.
+
+STAGE 7:
+Social systems, multiplayer and shared world persistence.
+
+STAGE 8:
+Fantasy regions, magical creatures and AETHER.
+
+STAGE 9:
+Weather, seasons, audio and world events.
+
+STAGE 10:
+Performance optimization, bug fixing and full testing.
+
+After each stage:
+
+- Run the project.
+- Test the implemented features.
+- Fix errors.
+- Check existing systems.
+- Verify that the new features are connected.
+- Record what is completed and what remains.
+
+If execution limits interrupt the work, save the current progress and provide a precise continuation report.
+
+==================================================
+PART 23 — FINAL ACCEPTANCE TEST
+==================================================
+
+Before declaring the transformation complete, verify that a player can:
+
+1. Enter the actual 3D world.
+2. Explore different regions.
+3. Walk through populated environments.
+4. Enter functional buildings.
+5. Interact with NPCs.
+6. Observe animals behaving naturally.
+7. Use transportation.
+8. Visit shops and purchase products.
+9. Build and customize a property.
+10. Collect and craft resources.
+11. Open the map and navigate to a destination.
+12. Experience changing weather and time.
+13. Meet other players if multiplayer is configured.
+14. Save progress and return to the world.
+15. Discover different activities and locations.
+
+Do not mark any test successful unless it has actually been performed.
+
+==================================================
+FINAL VISION — WHAT ZYNORA MUST BECOME
+==================================================
+
+ZYNORA is a persistent virtual universe.
+
+It is not simply a battle game.
+It is not simply a survival game.
+It is not simply a building game.
+It is not simply a social application.
+It is not simply a beautiful 3D environment.
+
+It combines the freedom of exploration, the depth of everyday life, the creativity of construction, the excitement of discovery, the richness of civilization, the beauty of nature and the possibilities of fantasy.
+
+A player can wake up in their virtual home, walk through their neighborhood, visit a café, meet friends, travel to another city, explore a forest, discover a magical creature, build a business, create something new and return home.
+
+Another player can choose a completely different experience.
+
+There must be no single correct way to live in ZYNORA.
+
+The world should feel like it continues to exist beyond the player's immediate actions.
+
+THE MOST IMPORTANT REQUIREMENT:
+
+Do not build a world that merely looks alive in screenshots.
+
+Build interconnected systems that make the world function.
+
+A shop must work.
+A building must be enterable.
+A vehicle must be drivable.
+An animal must behave.
+An NPC must have a purpose.
+A house must be usable.
+A map must lead somewhere.
+A business must have an economy.
+A player's creation must persist.
+
+Every system must contribute to the same coherent world.
+
+Make ZYNORA visually premium, technically structured, deeply interactive, persistent and expandable.
+
+Start by inspecting the existing project and then begin implementing the transformation in stages.
+
+Do not stop after writing a plan. Implement the highest-priority working stage, test it and report exactly what was completed.

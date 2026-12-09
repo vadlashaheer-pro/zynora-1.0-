@@ -1,0 +1,2817 @@
+ZYNORA — THE ULTIMATE LIVING FANTASY UNIVERSE
+
+MASTER WORLD DEVELOPMENT SPECIFICATION
+
+You are now working on ZYNORA, an ambitious, premium-quality, persistent 3D open-world fantasy sandbox and living civilization.
+
+Your mission is to transform the existing ZYNORA project into an extraordinary, beautiful, deeply interactive universe where the player can explore, build, craft, trade, create, discover, communicate, own properties, ride animals, interact with creatures, and experience a world that feels alive.
+
+This is not supposed to be a basic website, a static 3D scene, a small demonstration or a menu-based game.
+
+It must be a genuine playable 3D experience.
+
+The world should feel like a combination of a detailed fantasy adventure, an open-world civilization simulator, a survival sandbox, a magical universe and a creative building game, while maintaining its own original identity.
+
+Before making changes:
+
+Inspect the entire existing ZYNORA project.
+
+Understand its current architecture, framework, 3D engine, rendering system, controls, player controller, physics, assets, terrain, UI, saving system and existing features.
+
+Identify existing bugs and incomplete systems.
+
+Preserve all working features.
+
+Do not unnecessarily replace the entire project.
+
+Do not delete existing player progress, buildings, inventory or world data.
+
+Reuse existing systems wherever appropriate.
+
+Identify technical limitations before implementing features.
+
+Create a development plan that fits the actual project architecture.
+
+IMPORTANT:
+
+Do not attempt to generate all 60+ systems as disconnected features in one operation.
+
+Build the universe through carefully integrated development stages.
+
+Create a shared architecture so that future systems can connect to existing ones.
+
+Do not claim that a feature works unless it has actually been implemented and tested.
+
+Do not create decorative buttons that do nothing.
+
+Do not use static images as substitutes for actual 3D environments.
+
+Do not create fake NPCs that only stand still.
+
+Do not create fake trading, crafting, building or inventory systems.
+
+Every implemented feature must have real gameplay functionality.
+
+Create a massive continuous world with connected environments.
+
+The world should not consist of separate static backgrounds or a menu that teleports players between locations.
+
+The player should be able to physically travel through the environment.
+
+Create multiple regions:
+
+A. GREEN KINGDOM
+
+Large green grasslands.
+
+Beautiful villages.
+
+Rivers and lakes.
+
+Forests and farms.
+
+Medieval cities.
+
+Castles and bridges.
+
+Horses and wildlife.
+
+Merchant roads and marketplaces.
+
+B. ENCHANTED FORESTS
+
+Dense forests with different tree species.
+
+Giant ancient trees.
+
+Glowing plants.
+
+Hidden paths.
+
+Natural caves.
+
+Waterfalls.
+
+Magical ruins.
+
+Rare animals.
+
+Fantasy creatures.
+
+Hidden treasures.
+
+C. DESERT KINGDOM
+
+Huge sand dunes.
+
+Rocky deserts.
+
+Desert villages.
+
+Ancient pyramids and temples.
+
+Oasis settlements.
+
+Desert markets.
+
+Special desert plants.
+
+Sandstorms.
+
+Desert animals.
+
+Hidden underground locations.
+
+D. SNOW AND POLAR KINGDOM
+
+Snow-covered mountains.
+
+Frozen lakes.
+
+Snowy villages.
+
+Ice caves.
+
+Pine forests.
+
+Frozen waterfalls.
+
+Snowstorms.
+
+Polar wildlife.
+
+Northern lights.
+
+Ancient frozen structures.
+
+E. MOUNTAIN KINGDOM
+
+Extremely tall mountains.
+
+Mountain villages.
+
+Climbing paths.
+
+Waterfalls.
+
+Deep valleys.
+
+Suspended bridges.
+
+Mines.
+
+Dragon territories.
+
+Hidden temples.
+
+Snow-covered peaks.
+
+F. OCEAN AND ISLAND KINGDOM
+
+Large oceans.
+
+Tropical islands.
+
+Beaches.
+
+Coral reefs.
+
+Underwater environments.
+
+Fishing settlements.
+
+Harbors.
+
+Trading ships.
+
+Shipwrecks.
+
+Underwater ruins.
+
+G. MAGICAL KINGDOM
+
+Wizard towers.
+
+Enchanted forests.
+
+Magical gardens.
+
+Floating islands.
+
+Ancient portals.
+
+Crystal caves.
+
+Magical libraries.
+
+Mysterious ruins.
+
+Fantasy architecture.
+
+Rare magical creatures.
+
+H. UNDERGROUND KINGDOM
+
+Large underground caves.
+
+Crystal formations.
+
+Underground rivers.
+
+Ancient mining settlements.
+
+Hidden cities.
+
+Rare minerals.
+
+Underground lakes.
+
+Secret chambers.
+
+Mysterious creatures.
+
+Connect these regions through roads, paths, rivers, mountains, tunnels, bridges, coastlines and natural geographical transitions.
+
+Use world streaming and level-of-detail systems where necessary to support large environments.
+
+The environment must feel alive.
+
+GRASS:
+
+Different grass varieties.
+
+Short grass, tall grass and wild grass.
+
+Grass with different colours.
+
+Grass moving with wind.
+
+Grass reacting to rain.
+
+Grass becoming wet.
+
+Grass changing with seasons.
+
+Flowers growing between grass.
+
+Grass appearing in different densities.
+
+Harvestable plants where appropriate.
+
+TREES:
+
+Oak trees.
+
+Pine trees.
+
+Birch trees.
+
+Cherry blossom trees.
+
+Palm trees.
+
+Fruit trees.
+
+Giant ancient trees.
+
+Magical glowing trees.
+
+Dead trees.
+
+Small bushes.
+
+Different tree shapes and sizes.
+
+Tree behaviour:
+
+Branches move in wind.
+
+Leaves move naturally.
+
+Leaves fall during autumn.
+
+Trees grow over time.
+
+Fruit grows on fruit trees.
+
+Players can gather appropriate resources.
+
+Trees can be planted and regrown.
+
+Trees respond visually to seasons and weather.
+
+PLANTS:
+
+Wildflowers.
+
+Medicinal plants.
+
+Mushrooms.
+
+Herbs.
+
+Berry bushes.
+
+Magical plants.
+
+Rare flowers.
+
+Fruit-bearing plants.
+
+Decorative plants.
+
+Aquatic plants.
+
+Give plants different growth requirements, appearances, uses and habitats.
+
+TERRAIN:
+
+Grass.
+
+Soil.
+
+Mud.
+
+Sand.
+
+Gravel.
+
+Rock.
+
+Snow.
+
+Ice.
+
+Volcanic ground.
+
+Wet ground.
+
+Moss-covered surfaces.
+
+Use appropriate textures, geometry, material variation and environmental effects.
+
+Create a complete day-and-night system.
+
+SUN:
+
+The sun should move across the sky.
+
+Realistic sunrise.
+
+Golden morning light.
+
+Bright midday sunlight.
+
+Warm sunset.
+
+Gradual transition into night.
+
+Changing shadows throughout the day.
+
+MOON:
+
+Visible moon at night.
+
+Moon phases.
+
+Moonlight.
+
+Stars.
+
+Constellations.
+
+Special magical astronomical events.
+
+SKY:
+
+Moving clouds.
+
+Different cloud densities.
+
+Clear skies.
+
+Cloudy skies.
+
+Storm clouds.
+
+Beautiful sunsets.
+
+Atmospheric haze.
+
+Stars and night skies.
+
+Occasional shooting stars.
+
+LIGHTING:
+
+Dynamic shadows.
+
+Ambient lighting.
+
+Reflections where appropriate.
+
+Interior lighting.
+
+Torchlight.
+
+Fireplace lighting.
+
+Magical light sources.
+
+Natural colour transitions.
+
+All lighting should be implemented in the actual 3D rendering environment.
+
+Implement dynamic weather that changes the environment.
+
+WEATHER TYPES:
+
+Sunny.
+
+Cloudy.
+
+Light rain.
+
+Heavy rain.
+
+Thunderstorms.
+
+Lightning.
+
+Strong winds.
+
+Fog.
+
+Morning mist.
+
+Snowfall.
+
+Blizzards.
+
+Frost.
+
+Heat waves.
+
+Sandstorms.
+
+Weather interactions:
+
+Rain should create wet surfaces and puddles.
+
+Rain should affect plants and farming.
+
+Wind should move trees, grass and suitable objects.
+
+Snow should accumulate on appropriate surfaces.
+
+Fog should reduce visibility.
+
+Lightning should illuminate the environment.
+
+NPCs should respond to bad weather.
+
+Animals should seek appropriate shelter.
+
+Farming should respond to environmental conditions.
+
+Weather should transition smoothly rather than switching abruptly.
+
+SEASONS:
+
+Spring.
+
+Summer.
+
+Autumn.
+
+Winter.
+
+Each season should affect vegetation, weather, farming, clothing, wildlife and visual appearance.
+
+Create detailed, beautiful, enterable buildings.
+
+BUILDING TYPES:
+
+Wooden cottages.
+
+Stone houses.
+
+Farmhouses.
+
+Modern houses.
+
+Medieval homes.
+
+Mansions.
+
+Villas.
+
+Castles.
+
+Palaces.
+
+Wizard towers.
+
+Inns.
+
+Restaurants.
+
+Bakeries.
+
+Blacksmith workshops.
+
+Libraries.
+
+Schools.
+
+Hospitals.
+
+Warehouses.
+
+Shops.
+
+Stables.
+
+Barns.
+
+Watchtowers.
+
+Temples.
+
+Harborside buildings.
+
+ARCHITECTURAL DETAILS:
+
+Different roof shapes.
+
+Roof tiles.
+
+Wooden beams.
+
+Stone walls.
+
+Bricks.
+
+Windows.
+
+Glass.
+
+Doors.
+
+Chimneys.
+
+Balconies.
+
+Stairs.
+
+Railings.
+
+Gardens.
+
+Fences.
+
+Gates.
+
+Decorative details.
+
+INTERIORS:
+
+Create fully enterable interiors with:
+
+Living rooms.
+
+Bedrooms.
+
+Kitchens.
+
+Dining rooms.
+
+Bathrooms.
+
+Libraries.
+
+Storage rooms.
+
+Workshops.
+
+Fireplaces.
+
+Tables.
+
+Chairs.
+
+Beds.
+
+Cupboards.
+
+Shelves.
+
+Lamps.
+
+Paintings.
+
+Decorations.
+
+Functional doors and containers.
+
+NPCs should use buildings naturally.
+
+People should enter shops, work in workshops, eat in restaurants, sleep in homes and visit public locations.
+
+Cities should feel like real communities.
+
+Include:
+
+Streets.
+
+Roads.
+
+Footpaths.
+
+Bridges.
+
+Squares.
+
+Marketplaces.
+
+Residential districts.
+
+Commercial districts.
+
+Farms.
+
+Workshops.
+
+Parks.
+
+Gardens.
+
+Public buildings.
+
+Town halls.
+
+Harbors.
+
+Transport stations.
+
+City walls.
+
+Gates.
+
+Castles.
+
+Each settlement should have its own identity, architecture, economy, residents and surrounding environment.
+
+Create small villages, medium-sized towns and large cities.
+
+Include NPC traffic, pedestrians, merchants, workers, animals and visitors.
+
+Create a diverse population of original NPCs.
+
+NPCs should have:
+
+Different faces.
+
+Different hairstyles.
+
+Different clothing.
+
+Different body proportions.
+
+Different ages represented appropriately.
+
+Different animations.
+
+Different voices where supported.
+
+Different personalities.
+
+Different professions.
+
+Different daily schedules.
+
+PERSONALITIES:
+
+Create people who can be:
+
+Friendly.
+
+Curious.
+
+Shy.
+
+Cheerful.
+
+Serious.
+
+Brave.
+
+Cautious.
+
+Helpful.
+
+Creative.
+
+Business-minded.
+
+Adventurous.
+
+Mysterious.
+
+Do not make every NPC behave identically.
+
+NPC ACTIVITIES:
+
+Walking.
+
+Running.
+
+Sitting.
+
+Talking.
+
+Eating.
+
+Drinking.
+
+Working.
+
+Shopping.
+
+Cooking.
+
+Reading.
+
+Farming.
+
+Building.
+
+Fishing.
+
+Sleeping.
+
+Visiting friends.
+
+Travelling.
+
+Celebrating festivals.
+
+NPCs must have sensible schedules and use navigation and interaction systems.
+
+Implement professions with actual gameplay responsibilities.
+
+PROFESSIONS:
+
+Farmers.
+
+Merchants.
+
+Blacksmiths.
+
+Carpenters.
+
+Builders.
+
+Miners.
+
+Chefs.
+
+Bakers.
+
+Fishermen.
+
+Doctors.
+
+Teachers.
+
+Guards.
+
+Explorers.
+
+Wizards.
+
+Scientists.
+
+Tailors.
+
+Stable workers.
+
+Transport workers.
+
+Traders.
+
+Librarians.
+
+Gardeners.
+
+Mechanics.
+
+Shipbuilders.
+
+Hunters and wildlife trackers.
+
+Every profession should have:
+
+Appropriate clothing.
+
+Tools.
+
+Workplaces.
+
+Daily schedules.
+
+Required resources.
+
+Production activities.
+
+Economic responsibilities.
+
+Interactions with other professions.
+
+Example:
+
+A farmer grows wheat.
+
+The farmer sells wheat to a merchant.
+
+A baker purchases wheat from the merchant.
+
+The baker creates bread.
+
+The baker sells bread to customers.
+
+The customers pay for the bread.
+
+The farmer earns money and purchases tools from the blacksmith.
+
+The blacksmith purchases metal from miners.
+
+This must be an actual interconnected economic simulation.
+
+The player should be able to approach NPCs and interact with them.
+
+Use an interaction key such as E.
+
+Create a polished conversation interface.
+
+The player should be able to:
+
+Ask for directions.
+
+Ask about the person's profession.
+
+Ask about the settlement.
+
+Ask about local shops.
+
+Ask about quests.
+
+Ask about nearby locations.
+
+Ask about animals and creatures.
+
+Trade.
+
+Request assistance.
+
+Build friendships.
+
+Discuss world events.
+
+NPC responses should reflect:
+
+Their personality.
+
+Their profession.
+
+Their location.
+
+Their available knowledge.
+
+Their memories.
+
+The current situation.
+
+Their relationship with the player.
+
+NPCs should remember important interactions where appropriate.
+
+NPCs should also talk to one another.
+
+IMPORTANT TECHNICAL REQUIREMENT:
+
+Do not send continuous expensive AI requests for every NPC action.
+
+Use efficient local behaviour systems for routine actions.
+
+Use AI model requests for meaningful conversations and complex decisions.
+
+Provide safe fallback dialogue when AI services are unavailable.
+
+Never pretend an AI conversation succeeded if the request failed.
+
+Create a functioning economic world.
+
+FEATURES:
+
+NPC-to-NPC trading.
+
+Player-to-NPC trading.
+
+Shops.
+
+Marketplaces.
+
+Merchant inventories.
+
+Buying.
+
+Selling.
+
+Negotiation.
+
+Item prices.
+
+Supply and demand.
+
+Resource shortages.
+
+Local market differences.
+
+Trading between settlements.
+
+Delivery services.
+
+Storage warehouses.
+
+Business ownership.
+
+Example supply chains:
+
+Farmers supply restaurants.
+
+Miners supply blacksmiths.
+
+Carpenters supply builders.
+
+Fishermen supply food markets.
+
+Tailors supply clothing stores.
+
+Merchants transport goods between settlements.
+
+Businesses should have real inventories and transactions.
+
+The economy should not be merely a decorative interface.
+
+Create a large wildlife ecosystem.
+
+LAND ANIMALS:
+
+Horses.
+
+Deer.
+
+Rabbits.
+
+Foxes.
+
+Wolves.
+
+Bears.
+
+Goats.
+
+Sheep.
+
+Cows.
+
+Pigs.
+
+Chickens.
+
+Cats.
+
+Dogs.
+
+BIRDS:
+
+Eagles.
+
+Owls.
+
+Parrots.
+
+Crows.
+
+Sparrows.
+
+Ducks.
+
+Swans.
+
+AQUATIC ANIMALS:
+
+Fish.
+
+Turtles.
+
+Dolphins.
+
+Whales.
+
+Other original fantasy aquatic creatures.
+
+INSECTS:
+
+Bees.
+
+Butterflies.
+
+Fireflies.
+
+Dragonflies.
+
+Beetles.
+
+Ants.
+
+Each species should have:
+
+A suitable habitat.
+
+Unique appearance.
+
+Movement animations.
+
+Feeding behaviour.
+
+Resting behaviour.
+
+Social behaviour.
+
+Environmental reactions.
+
+Appropriate sounds.
+
+Animals should not simply stand still.
+
+Create believable movement, navigation, and interactions.
+
+Create a detailed horse system.
+
+HORSE FEATURES:
+
+Different breeds.
+
+Different colours.
+
+Different markings.
+
+Different sizes.
+
+Saddles.
+
+Reins.
+
+Horse equipment.
+
+Stables.
+
+Horse traders.
+
+Horse care.
+
+Feeding.
+
+Grooming.
+
+Naming and ownership.
+
+RIDING:
+
+Mounting.
+
+Dismounting.
+
+Walking.
+
+Trotting.
+
+Galloping.
+
+Turning.
+
+Jumping.
+
+Stopping.
+
+Appropriate movement animations.
+
+Camera adjustments while riding.
+
+Horse movement must use actual movement logic and physics.
+
+Create original fantasy dragons.
+
+DRAGON TYPES:
+
+Fire dragons.
+
+Ice dragons.
+
+Forest dragons.
+
+Mountain dragons.
+
+Crystal dragons.
+
+Water dragons.
+
+Rare legendary dragons.
+
+Each dragon should have:
+
+Unique anatomy.
+
+Distinct appearance.
+
+Different colours.
+
+Wings.
+
+Flight animations.
+
+Walking animations.
+
+Landing animations.
+
+Resting animations.
+
+Environmental interactions.
+
+Territories.
+
+Habitats.
+
+Behaviour patterns.
+
+DRAGON ACTIVITIES:
+
+Flying above mountains.
+
+Resting in caves.
+
+Exploring their territories.
+
+Visiting water sources.
+
+Interacting with other creatures.
+
+Guarding nests.
+
+Responding to nearby activity.
+
+Create rare dragon discoveries and quests.
+
+Some dragons may become companions through meaningful gameplay and progression.
+
+Do not make dragons merely static decorative models.
+
+Create original fantasy creatures.
+
+Include:
+
+Forest creatures.
+
+Cave creatures.
+
+Desert creatures.
+
+Mountain creatures.
+
+Snow creatures.
+
+Magical creatures.
+
+Ancient guardians.
+
+Rare legendary creatures.
+
+Each should have:
+
+Distinct visual identity.
+
+Habitat.
+
+Behaviour.
+
+Movement.
+
+Sound.
+
+Detection system.
+
+Territory.
+
+Interaction mechanics.
+
+Appropriate encounter difficulty.
+
+Encounters should be exciting and non-graphic.
+
+Use discovery clues such as tracks, sounds, unusual vegetation and environmental changes.
+
+Build a complete fantasy magic system.
+
+MAGIC TYPES:
+
+Fire.
+
+Water.
+
+Ice.
+
+Nature.
+
+Earth.
+
+Wind.
+
+Lightning.
+
+Light.
+
+Shadow.
+
+Crystal.
+
+MAGICAL FEATURES:
+
+Spellbooks.
+
+Magical schools.
+
+Wizards.
+
+Magical libraries.
+
+Ancient runes.
+
+Enchanted weapons.
+
+Magical tools.
+
+Potions.
+
+Magic crystals.
+
+Enchantment stations.
+
+Magical creatures.
+
+Secret magical locations.
+
+Floating islands.
+
+Ancient portals.
+
+Magic must have actual visual effects, animations, sounds and gameplay interactions.
+
+Allow players to discover magical recipes and abilities through exploration.
+
+This is one of ZYNORA's most important systems.
+
+The player should be able to create a huge variety of objects.
+
+CRAFTING CATEGORIES:
+
+Tools.
+
+Mining equipment.
+
+Building materials.
+
+Furniture.
+
+Decorations.
+
+Food.
+
+Potions.
+
+Magical objects.
+
+Equipment.
+
+Protective gear.
+
+Transport equipment.
+
+Farming equipment.
+
+Storage systems.
+
+Lighting.
+
+Machines.
+
+Animal equipment.
+
+Boats.
+
+Structures.
+
+Inventions.
+
+Advanced constructions.
+
+RESOURCE TYPES:
+
+Wood.
+
+Stone.
+
+Clay.
+
+Sand.
+
+Iron.
+
+Copper.
+
+Gold.
+
+Other metals.
+
+Crystals.
+
+Herbs.
+
+Flowers.
+
+Fibres.
+
+Animal-derived materials obtained through appropriate gameplay systems.
+
+Magical resources.
+
+Create:
+
+Crafting recipes.
+
+Crafting stations.
+
+Ingredient requirements.
+
+Item properties.
+
+Equipment upgrades.
+
+Enchantments.
+
+Discovery-based recipes.
+
+Allow combinations of components and materials to produce different creations.
+
+Avoid limiting the entire system to a tiny collection of preset objects.
+
+Create a flexible building system inspired by creative sandbox construction.
+
+The player should be able to:
+
+Place blocks.
+
+Remove blocks.
+
+Place walls.
+
+Create floors.
+
+Build roofs.
+
+Add windows.
+
+Add doors.
+
+Build stairs.
+
+Construct bridges.
+
+Create towers.
+
+Build castles.
+
+Design rooms.
+
+Place furniture.
+
+Decorate buildings.
+
+Change material types.
+
+Change colours.
+
+Save designs.
+
+Continue construction later.
+
+Include grid snapping and free-placement options.
+
+Ensure objects align correctly.
+
+Provide collision detection and placement validation.
+
+Structures should be saved and restored correctly.
+
+Create a full farming ecosystem.
+
+FEATURES:
+
+Soil preparation.
+
+Seed planting.
+
+Watering.
+
+Crop growth.
+
+Harvesting.
+
+Fruit trees.
+
+Vegetable gardens.
+
+Orchards.
+
+Greenhouses.
+
+Irrigation.
+
+Farming tools.
+
+Storage barns.
+
+Livestock care.
+
+Crop trading.
+
+Farm workers.
+
+Crops should have growth stages.
+
+Different crops should require appropriate environmental conditions.
+
+Farmers should actually work in their fields.
+
+Create a cooking system.
+
+Include:
+
+Ingredients.
+
+Recipes.
+
+Kitchens.
+
+Stoves.
+
+Ovens.
+
+Cooking pots.
+
+Bakeries.
+
+Restaurants.
+
+Food markets.
+
+Food storage.
+
+Freshness.
+
+Meal preparation.
+
+NPC food preferences.
+
+Allow the player to discover recipes and cook meals.
+
+NPCs should purchase and consume food through the economy.
+
+Create realistic-looking interactive water.
+
+FEATURES:
+
+Rivers.
+
+Lakes.
+
+Oceans.
+
+Waterfalls.
+
+Ponds.
+
+Beaches.
+
+Wetlands.
+
+Underwater caves.
+
+Coral reefs.
+
+Aquatic plants.
+
+Fish.
+
+Underwater ruins.
+
+Shipwrecks.
+
+PLAYER INTERACTIONS:
+
+Enter water.
+
+Swim.
+
+Dive.
+
+Surface.
+
+Exit water.
+
+Fish.
+
+Use boats.
+
+Explore underwater areas.
+
+Fix and test water movement carefully.
+
+The player must never become permanently stuck when entering water.
+
+Swimming controls, camera behaviour and physics must work correctly.
+
+Create underground environments.
+
+Include:
+
+Natural caves.
+
+Crystal caves.
+
+Mines.
+
+Underground lakes.
+
+Ancient ruins.
+
+Hidden passages.
+
+Mineral deposits.
+
+Underground settlements.
+
+Secret chambers.
+
+MINING:
+
+Identify mineral deposits.
+
+Gather resources.
+
+Use tools.
+
+Store minerals.
+
+Transport resources.
+
+Sell resources.
+
+Use materials in crafting.
+
+Use different visual appearances and material properties for different minerals.
+
+Include:
+
+Islands.
+
+Ports.
+
+Fishing villages.
+
+Trading ships.
+
+Boats.
+
+Shipbuilding.
+
+Ocean exploration.
+
+Underwater discoveries.
+
+Coral environments.
+
+Marine wildlife.
+
+Lighthouses.
+
+Harbors.
+
+Maritime trade.
+
+Ships and boats should have real movement and interaction systems.
+
+Create different civilizations.
+
+Each kingdom should have:
+
+Unique architecture.
+
+Clothing.
+
+Traditions.
+
+Food.
+
+Festivals.
+
+Regional materials.
+
+Local businesses.
+
+Different landscapes.
+
+Local economic systems.
+
+Create:
+
+Kings and queens.
+
+Village leaders.
+
+Mayors.
+
+Councils.
+
+Royal guards.
+
+Royal buildings.
+
+Kingdom territories.
+
+Include diplomacy, trade agreements and relationships between settlements.
+
+NPCs should have social relationships.
+
+Include:
+
+Families.
+
+Parents.
+
+Children.
+
+Grandparents.
+
+Friends.
+
+Neighbours.
+
+Colleagues.
+
+Business partners.
+
+NPCs should:
+
+Visit one another.
+
+Share meals.
+
+Attend community events.
+
+Celebrate festivals.
+
+Work together.
+
+Help one another.
+
+Remember important interactions.
+
+Create believable social routines without simulating every detail unnecessarily.
+
+Create fully functional businesses.
+
+Include:
+
+Grocery shops.
+
+Clothing stores.
+
+Furniture stores.
+
+Blacksmiths.
+
+Bakeries.
+
+Restaurants.
+
+Potion shops.
+
+Magical stores.
+
+Building supply shops.
+
+Horse stables.
+
+Transport businesses.
+
+Mining businesses.
+
+Farming businesses.
+
+The player should be able to:
+
+Visit shops.
+
+Browse inventories.
+
+Buy items.
+
+Sell items.
+
+Own businesses.
+
+Manage stock.
+
+Hire workers.
+
+Set prices.
+
+Earn money.
+
+Expand businesses.
+
+Business inventories and transactions must persist.
+
+Create:
+
+Horses.
+
+Carriages.
+
+Carts.
+
+Bicycles.
+
+Cars.
+
+Boats.
+
+Ships.
+
+Fantasy transport.
+
+Vehicles should have:
+
+Movement.
+
+Steering.
+
+Acceleration.
+
+Braking.
+
+Collision.
+
+Appropriate camera behaviour.
+
+Entry and exit interactions.
+
+Customisation.
+
+Storage where appropriate.
+
+Create transport routes and NPC delivery systems.
+
+Allow the player to establish a personal life in the world.
+
+Features:
+
+Buy land.
+
+Own houses.
+
+Build properties.
+
+Furnish interiors.
+
+Store objects.
+
+Own farms.
+
+Own shops.
+
+Hire workers.
+
+Own stables.
+
+Keep companions.
+
+Manage warehouses.
+
+Expand property.
+
+Player creations must remain saved between sessions.
+
+Create an advanced character customisation system.
+
+Include:
+
+Original character designs.
+
+Hairstyles.
+
+Hair colours.
+
+Clothing.
+
+Armour.
+
+Boots.
+
+Gloves.
+
+Hats.
+
+Accessories.
+
+Capes.
+
+Fantasy outfits.
+
+Seasonal clothing.
+
+Character emotes.
+
+Animation styles.
+
+Ensure clothing and equipment fit the character correctly.
+
+Include:
+
+Music performances.
+
+Musical instruments.
+
+Taverns.
+
+Theatres.
+
+Festivals.
+
+Dancing.
+
+Horse racing.
+
+Archery competitions.
+
+Ball games.
+
+Swimming competitions.
+
+Community tournaments.
+
+NPCs should participate and respond to these events.
+
+Create a world with history.
+
+Include:
+
+Forgotten kingdoms.
+
+Ancient temples.
+
+Lost cities.
+
+Ruined castles.
+
+Ancient libraries.
+
+Historical books.
+
+Secret maps.
+
+Archaeological discoveries.
+
+Hidden treasures.
+
+Mysterious objects.
+
+Ancient magical technologies.
+
+Players should discover the world's history through exploration, conversations, quests and environmental clues.
+
+Create several types of quests:
+
+Main storyline.
+
+Personal NPC quests.
+
+Exploration quests.
+
+Trading quests.
+
+Building quests.
+
+Crafting quests.
+
+Farming quests.
+
+Discovery quests.
+
+Creature discovery quests.
+
+Magical quests.
+
+Kingdom quests.
+
+Community projects.
+
+Quests should be connected to the actual world.
+
+NPCs should provide meaningful objectives and rewards.
+
+Create:
+
+Hidden chests.
+
+Rare minerals.
+
+Collectible objects.
+
+Ancient maps.
+
+Magical artefacts.
+
+Rare recipes.
+
+Historical books.
+
+Special decorations.
+
+Unique equipment.
+
+Discovery collections.
+
+Use exploration and clues to encourage discovery.
+
+Connect the environment into a functioning ecosystem.
+
+Examples:
+
+Plants grow under suitable conditions.
+
+Bees visit flowers.
+
+Birds build nests.
+
+Animals find food.
+
+Fish inhabit appropriate water environments.
+
+Forests regenerate.
+
+Seasons affect plant growth.
+
+Animals respond to weather.
+
+Natural resources regenerate where appropriate.
+
+Create efficient simulations rather than running unnecessary complex calculations for every object.
+
+Include:
+
+Butterflies.
+
+Bees.
+
+Fireflies.
+
+Dragonflies.
+
+Beetles.
+
+Ants.
+
+Other original small creatures.
+
+Create different behaviours and habitats.
+
+Examples:
+
+Butterflies around flowers.
+
+Bees near flowering plants.
+
+Fireflies during nighttime.
+
+Ants near suitable ground environments.
+
+Include:
+
+Flooding.
+
+Storms.
+
+Droughts.
+
+Snowstorms.
+
+Landslides.
+
+Volcanic activity.
+
+Seasonal environmental changes.
+
+World events should affect settlements and create opportunities for rebuilding and community cooperation.
+
+Keep events appropriate to the game's tone and avoid unnecessary graphic content.
+
+Settlements should evolve.
+
+Include:
+
+New buildings.
+
+Expanding markets.
+
+Growing populations.
+
+Improved roads.
+
+New businesses.
+
+Resource development.
+
+Community projects.
+
+Public infrastructure.
+
+Trade routes.
+
+The world should respond to meaningful player actions.
+
+Create:
+
+Settlement reputation.
+
+NPC relationships.
+
+Business reputation.
+
+Kingdom reputation.
+
+Friendship.
+
+Trust.
+
+Community recognition.
+
+Player decisions should affect how appropriate NPCs respond.
+
+Create a complete inventory system.
+
+Include:
+
+Backpacks.
+
+Equipment slots.
+
+Storage chests.
+
+Warehouses.
+
+Item categories.
+
+Stackable resources.
+
+Item properties.
+
+Durability where appropriate.
+
+Item descriptions.
+
+Sorting.
+
+Searching.
+
+Crafting ingredient tracking.
+
+Inventory changes must be saved reliably.
+
+Create unique discoverable locations:
+
+Giant world tree.
+
+Floating kingdoms.
+
+Crystal kingdom.
+
+Wizard academy.
+
+Ancient dragon sanctuary.
+
+Magical gardens.
+
+Hidden libraries.
+
+Enchanted lakes.
+
+Sky islands.
+
+Ancient portals.
+
+Forgotten temples.
+
+Secret villages.
+
+Each location should contain actual 3D environments, interactions and activities.
+
+Prepare the architecture for future multiplayer.
+
+Potential features:
+
+Friends.
+
+Shared properties.
+
+Shared building.
+
+Player trading.
+
+Shared settlements.
+
+Community events.
+
+Permissions.
+
+Shared progression.
+
+Do not pretend multiplayer works unless actual networking, server authority, synchronisation and persistence have been implemented.
+
+Keep the architecture ready for a future multiplayer expansion.
+
+Visual quality is extremely important.
+
+The world should have:
+
+Detailed 3D models.
+
+Beautiful architecture.
+
+High-quality materials.
+
+Natural lighting.
+
+Detailed terrain.
+
+Realistic-looking water.
+
+Atmospheric effects.
+
+Smooth character animations.
+
+Detailed animal models.
+
+High-quality creature animations.
+
+Beautiful skies.
+
+Rich environmental colours.
+
+Cinematic views.
+
+Polished user interfaces.
+
+Avoid:
+
+Primitive-looking buildings.
+
+Empty landscapes.
+
+Repeated identical houses.
+
+Repeated identical NPCs.
+
+Floating objects.
+
+Flat-looking environments.
+
+Static creatures.
+
+Cheap-looking placeholder assets.
+
+Use original designs and maintain visual consistency.
+
+The generated ZYNORA fantasy-world reference image should be used as a visual direction if available.
+
+IMPORTANT: Do not display that reference image as the world. Recreate its visual qualities through actual 3D geometry, materials, lighting, terrain, structures, characters, creatures and effects.
+
+Create environmental audio.
+
+Include:
+
+Birds.
+
+Wind.
+
+Leaves.
+
+Rain.
+
+Thunder.
+
+Rivers.
+
+Waterfalls.
+
+Ocean waves.
+
+Footsteps.
+
+Horse movement.
+
+Dragon sounds.
+
+City ambience.
+
+Market conversations.
+
+Workshops.
+
+Blacksmith sounds.
+
+Magical effects.
+
+Interior ambience.
+
+Original background music.
+
+Audio should change according to the player's environment.
+
+Maintain a reliable player controller.
+
+Include:
+
+Walking.
+
+Running.
+
+Jumping.
+
+Climbing where supported.
+
+Swimming.
+
+Diving.
+
+Riding.
+
+Sitting.
+
+Sleeping.
+
+Interacting.
+
+First-person camera.
+
+Third-person camera.
+
+The player must:
+
+Move smoothly.
+
+Rotate correctly.
+
+Respond to keyboard input.
+
+Collide correctly with the environment.
+
+Move across slopes.
+
+Enter and exit water.
+
+Recover from accidental stuck states.
+
+Create a reliable interaction system for nearby objects and NPCs.
+
+Create a functional world map.
+
+Include:
+
+Regions.
+
+Cities.
+
+Villages.
+
+Roads.
+
+Rivers.
+
+Mountains.
+
+Points of interest.
+
+Player location.
+
+Discovered locations.
+
+Quest locations.
+
+Markers.
+
+Allow players to place their own map markers.
+
+Do not make teleportation the main method of travel.
+
+The world must remember important player changes.
+
+Save:
+
+Player location.
+
+Player appearance.
+
+Inventory.
+
+Equipment.
+
+Buildings.
+
+Player properties.
+
+Resources.
+
+Crafting progress.
+
+Quests.
+
+Reputation.
+
+Businesses.
+
+Important NPC relationships.
+
+Important world changes.
+
+Use reliable storage architecture.
+
+Handle errors and interrupted saves safely.
+
+Do not overwrite existing saves.
+
+The world must remain playable.
+
+Implement:
+
+Chunk-based world loading.
+
+Level of detail.
+
+Frustum culling.
+
+Efficient collision systems.
+
+Efficient NPC simulation.
+
+Efficient animal simulation.
+
+Asset reuse.
+
+Texture optimisation.
+
+Memory management.
+
+Background loading where supported.
+
+Distance-based simulation.
+
+Nearby objects should receive more detailed simulation.
+
+Distant NPCs and creatures should use simplified simulation until the player approaches.
+
+Avoid creating thousands of expensive active AI processes.
+
+Include:
+
+Graphics settings.
+
+Audio settings.
+
+Camera settings.
+
+Control settings.
+
+Sensitivity settings.
+
+Key remapping where supported.
+
+UI scaling.
+
+Quality presets.
+
+Performance indicators.
+
+Save and load options.
+
+Make the controls understandable and consistent.
+
+Create a premium game interface.
+
+Include:
+
+Inventory.
+
+Crafting.
+
+Building.
+
+Map.
+
+Quests.
+
+Character.
+
+Trading.
+
+Shops.
+
+Settings.
+
+Journal.
+
+Discovery records.
+
+Creature encyclopedia.
+
+World information.
+
+Use clean, attractive, readable designs.
+
+The UI must connect to actual gameplay systems.
+
+Do not make the game feel like a normal administration dashboard.
+
+THIS IS ONE OF THE MOST IMPORTANT REQUIREMENTS.
+
+All systems must communicate with one another.
+
+Examples:
+
+Weather affects farming.
+
+Weather affects NPC schedules.
+
+Weather affects animals.
+
+Seasons affect plants.
+
+Farmers supply food markets.
+
+Miners supply blacksmiths.
+
+Blacksmiths supply tools.
+
+Builders use construction materials.
+
+Merchants transport resources.
+
+NPCs purchase food.
+
+NPCs use their homes.
+
+Horses transport players and goods.
+
+Dragons inhabit suitable environments.
+
+Magical plants provide crafting materials.
+
+Player buildings become part of the settlement.
+
+Player businesses participate in the economy.
+
+World events affect settlements.
+
+Player decisions affect reputation.
+
+Discoveries unlock quests and recipes.
+
+Important changes persist after saving.
+
+Avoid isolated systems that do not communicate with each other.
+
+Do not attempt to implement every feature simultaneously.
+
+Use the following implementation roadmap.
+
+STAGE A — WORLD FOUNDATION
+
+Inspect the existing world.
+
+Improve terrain.
+
+Improve grass and vegetation.
+
+Improve trees.
+
+Improve sky and lighting.
+
+Improve buildings.
+
+Improve water.
+
+Improve environmental audio.
+
+STAGE B — LIVING ENVIRONMENT
+
+Weather.
+
+Seasons.
+
+Animal behaviour.
+
+Wildlife.
+
+Horse system.
+
+Environmental interactions.
+
+STAGE C — LIVING CIVILIZATION
+
+NPC navigation.
+
+Professions.
+
+Daily schedules.
+
+NPC-to-NPC interactions.
+
+Player conversations.
+
+Trading.
+
+Shops.
+
+Economy.
+
+STAGE D — CREATION SYSTEMS
+
+Inventory.
+
+Resource gathering.
+
+Mining.
+
+Crafting.
+
+Building.
+
+Farming.
+
+Cooking.
+
+Player ownership.
+
+STAGE E — FANTASY SYSTEMS
+
+Dragons.
+
+Monsters.
+
+Magical creatures.
+
+Magic.
+
+Enchanted locations.
+
+Ancient ruins.
+
+Legendary discoveries.
+
+STAGE F — WORLD EXPANSION
+
+New kingdoms.
+
+Underground environments.
+
+Oceans.
+
+Floating islands.
+
+Additional cities.
+
+Kingdom development.
+
+Advanced events.
+
+STAGE G — ADVANCED WORLD
+
+Persistent civilization.
+
+Player businesses.
+
+Advanced economic simulation.
+
+Multiplayer foundations.
+
+Performance optimisation.
+
+Comprehensive testing.
+
+Every feature must be tested in the actual running game.
+
+TEST:
+
+Player movement.
+
+Camera movement.
+
+Character rotation.
+
+Collision.
+
+Water entry and exit.
+
+Swimming.
+
+Building placement.
+
+Object interaction.
+
+Inventory.
+
+Crafting.
+
+Saving.
+
+Loading.
+
+NPC navigation.
+
+NPC conversations.
+
+Trading.
+
+Shop inventories.
+
+Animal behaviour.
+
+Horse riding.
+
+Creature movement.
+
+Weather transitions.
+
+Day-and-night transitions.
+
+Performance.
+
+Fix bugs before moving to dependent features.
+
+If a feature cannot be implemented yet, report it honestly.
+
+Do not replace the actual 3D game with a website.
+
+Do not replace gameplay with images.
+
+Do not make fake interactive buttons.
+
+Do not use teleport menus instead of a connected world.
+
+Do not make all NPCs identical.
+
+Do not make all buildings identical.
+
+Do not make animals static.
+
+Do not make weather purely decorative.
+
+Do not make crafting a fake menu.
+
+Do not make trading a fake interface.
+
+Do not destroy existing functionality.
+
+Do not claim incomplete features are finished.
+
+Do not create unnecessary duplicate systems.
+
+Do not sacrifice performance for unnecessary visual effects.
+
+Do not silently remove existing features to make room for new ones.
+
+Begin by analysing the existing ZYNORA project.
+
+Do not immediately attempt to build the entire universe.
+
+First:
+
+Identify the current working features.
+
+Identify the current broken features.
+
+Inspect the existing 3D engine and architecture.
+
+Identify which of the above systems already exist.
+
+Identify which systems are partially implemented.
+
+Identify which systems are missing.
+
+Determine the best implementation order.
+
+Identify required assets, services and dependencies.
+
+Create a detailed technical development plan.
+
+Identify the first achievable development stage.
+
+Then begin implementation of the first stage that fits the existing project and available context.
+
+Implement actual working functionality rather than merely describing what you would build.
+
+Preserve all existing functionality.
+
+After implementation, test the changes and provide a clear report containing:
+
+What was inspected.
+
+What was implemented.
+
+What actually works.
+
+What was tested.
+
+What bugs were fixed.
+
+What remains incomplete.
+
+What dependencies are required.
+
+What the next development stage should be.
+
+If the task is too large for one development session, complete a coherent working portion and clearly identify the remaining work.
+
+ZYNORA should become a universe where the player can:
+
+Wake up in a beautiful house.
+
+Walk outside into a living village.
+
+See grass moving in the wind.
+
+Hear birds singing in the trees.
+
+Watch sunlight illuminate the mountains.
+
+Visit the marketplace.
+
+Talk to merchants and villagers.
+
+Trade with people.
+
+Ride a horse through forests.
+
+Discover hidden caves.
+
+Meet dragons.
+
+Explore magical kingdoms.
+
+Gather rare materials.
+
+Build an enormous castle.
+
+Craft furniture, tools, equipment and magical objects.
+
+Grow a farm.
+
+Own a business.
+
+Hire workers.
+
+Make friends with NPCs.
+
+Discover ancient civilizations.
+
+Explore oceans and underground kingdoms.
+
+And return to a world where people, animals, businesses and settlements continue to live and evolve.
+
+The player should not feel as if they are navigating a collection of game features.
+
+They should feel as if they are exploring a real, living fantasy universe.
+
+ZYNORA IS NOT JUST A GAME WORLD. IT IS A WORLD WHERE PLAYERS CAN LIVE, CREATE, EXPLORE, BUILD, DISCOVER 

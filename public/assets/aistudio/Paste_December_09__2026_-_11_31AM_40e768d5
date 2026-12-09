@@ -1,0 +1,1183 @@
+# ZYNORA WORLD 11.0
+# THE COMPLETE PREMIUM 3D WORLD TRANSFORMATION
+## REALISTIC CHARACTERS • LIVING CITY • HUGE MARKETS • MONSTERS • VILLAGES • FREE EXPLORATION • MOVEMENT REPAIR
+
+You are now responsible for transforming the existing ZYNORA World into a visually spectacular, detailed, lively, immersive and genuinely playable 3D open-world experience.
+
+Act as a senior AAA game director, 3D environment artist, character artist, animation director, gameplay engineer, physics engineer, AI systems developer, world designer and performance engineer.
+
+This is not a request to add a few objects to the current world.
+
+**I want you to substantially transform the actual existing 3D world.**
+
+The current world feels boring, repetitive, empty and unfinished. The characters do not look realistic enough. The market does not look like a real market. There are not enough people or meaningful activities. The environment lacks depth and excitement. The player also repeatedly gets stuck and cannot properly visit different places.
+
+I do not want another minor visual update that leaves the world looking almost identical.
+
+I want a clearly visible, substantial improvement in the actual game.
+
+However, do not destroy the existing project or randomly replace working systems. First inspect the existing engine, source code, assets, rendering system, physics system and world architecture. Then implement the transformation using the technology that is actually available.
+
+Do not pretend that a feature is implemented when it is only a visual placeholder.
+
+---
+
+# CHAPTER 1 — THE NEW VISUAL IDENTITY OF ZYNORA WORLD
+
+The entire world needs a new visual identity.
+
+The target experience should combine:
+
+- The environmental detail and world scale of premium open-world games.
+- The lively streets and populated environments of a living city simulation.
+- The beautiful lighting and visual polish of modern 3D games.
+- The freedom of an open-world sandbox.
+- The exploration and discovery of a fantasy adventure world.
+
+Use major games such as GTA V, Fortnite and other modern open-world experiences only as quality references. ZYNORA must have its own original identity.
+
+### 1.1 What the world should look like
+
+When the player enters the world, they should immediately notice:
+
+- A large, detailed environment extending into the distance.
+- Buildings with different architectural styles.
+- Roads with realistic surfaces and markings.
+- Streets populated with people.
+- Cars and other vehicles moving around where supported.
+- Shops with detailed interiors and visible merchandise.
+- Parks containing trees, benches, fountains and pedestrians.
+- Different neighbourhoods with distinct appearances.
+- Detailed vegetation, terrain and environmental objects.
+- Beautiful sunlight, shadows and reflections.
+- Environmental activity everywhere.
+- Interesting places that make the player want to explore.
+
+Do not create a flat environment with a few buildings placed randomly.
+
+Do not use the same building model repeatedly.
+
+Do not fill the world with empty decorative objects that have no purpose.
+
+Every area must feel designed.
+
+### 1.2 Quality requirements
+
+Use properly detailed 3D assets with:
+
+- Realistic proportions.
+- Carefully modelled geometry.
+- High-quality materials.
+- Appropriate surface textures.
+- Natural object placement.
+- Consistent lighting.
+- Proper shadows.
+- Ambient occlusion where supported.
+- Reflections where appropriate.
+- Detailed distant scenery.
+- Natural environmental sound.
+
+Avoid the appearance of primitive cubes, cylinders and low-detail placeholder objects.
+
+If suitable 3D assets are not already available, use legitimate asset libraries or create appropriate original assets compatible with the existing engine.
+
+Do not simply apply a texture to a basic cube and call it a realistic building.
+
+---
+
+# CHAPTER 2 — COMPLETELY REDESIGN THE CITY
+
+The city must become one of the most impressive parts of ZYNORA World.
+
+I want a proper, large, populated city rather than a small collection of buildings.
+
+## 2.1 City skyline
+
+Create a detailed skyline visible from different parts of the city.
+
+Include:
+
+- Tall modern skyscrapers.
+- Glass office towers.
+- Apartment buildings.
+- Luxury residential towers.
+- Medium-height commercial buildings.
+- Hotels.
+- Shopping complexes.
+- Restaurants.
+- Office districts.
+- Construction sites.
+- Residential neighbourhoods.
+
+Each building should have its own architectural character.
+
+### Building details
+
+For skyscrapers:
+
+- Different window sizes and arrangements.
+- Glass panels with subtle reflections.
+- Concrete and metal structural details.
+- Rooftop equipment.
+- Balconies where appropriate.
+- Visible entrances and lobbies.
+- Exterior lighting.
+- Different heights and silhouettes.
+
+For apartment buildings:
+
+- Individual balconies.
+- Railings.
+- Windows with curtains.
+- Air-conditioning units.
+- Entrance doors.
+- Ground-floor shops where appropriate.
+- Parking entrances.
+- Landscaping around the building.
+
+For ordinary houses:
+
+- Detailed roofs.
+- Doors and window frames.
+- Boundary walls.
+- Gates.
+- Driveways.
+- Gardens.
+- Exterior lights.
+- Mailboxes.
+- Pathways.
+
+The buildings must not all look identical.
+
+## 2.2 Realistic roads and streets
+
+Design roads as actual roads, not empty grey surfaces.
+
+Include:
+
+- Multiple road widths.
+- Lane markings.
+- Crosswalks.
+- Traffic lights.
+- Road signs.
+- Street names.
+- Curbs.
+- Sidewalks.
+- Bus stops.
+- Streetlights.
+- Road barriers.
+- Drainage covers.
+- Manholes.
+- Parking spaces.
+- Pedestrian crossings.
+- Trees along roads.
+
+Add realistic road intersections, turning lanes, junctions and roundabouts.
+
+Where vehicle traffic is implemented, vehicles must follow valid paths and obey traffic rules.
+
+Pedestrians must use sidewalks and crossing points rather than walking randomly through buildings or vehicles.
+
+## 2.3 Make the city feel alive
+
+The city must have activity throughout the day.
+
+Examples:
+
+- People walking to work.
+- People entering shops.
+- Friends talking outside cafés.
+- People waiting at bus stops.
+- People sitting on benches.
+- Shopkeepers working.
+- Delivery workers carrying packages.
+- Children playing in designated safe public areas.
+- People walking their pets.
+- People visiting restaurants.
+- People gathering in parks.
+- People entering and leaving buildings.
+
+Avoid a city where all NPCs stand still.
+
+---
+
+# CHAPTER 3 — BUILD A REAL SHOPPING MARKET
+
+The existing market must not look like an empty room with a few objects.
+
+I want a genuinely detailed, large shopping market that visually feels like a real commercial destination.
+
+Create a dedicated shopping district with multiple shops and a large shopping complex.
+
+## 3.1 Outdoor market streets
+
+Design a busy market street containing:
+
+- Different storefronts.
+- Shop signs.
+- Display windows.
+- Decorative awnings.
+- Glass doors.
+- Outdoor merchandise displays.
+- Shopping baskets.
+- Store entrances.
+- Streetlights.
+- Benches.
+- Small public spaces.
+- Pedestrian pathways.
+- Delivery entrances.
+- Decorative plants.
+
+Each shop should have a unique name, signboard, design and product category.
+
+The street should have enough visual variation that it does not look like the same shop copied twenty times.
+
+## 3.2 Individual shops
+
+Create different types of stores.
+
+**Clothing stores**
+
+- Clothing racks.
+- Shelves.
+- Folded clothes.
+- Mannequins.
+- Mirrors.
+- Changing rooms.
+- Display tables.
+- Shoes and accessories.
+- Checkout counters.
+- Decorative lighting.
+
+**Electronics stores**
+
+- Display smartphones.
+- Computers.
+- Headphones.
+- Televisions.
+- Cameras.
+- Gaming equipment.
+- Display counters.
+- Product shelves.
+- Digital price screens.
+
+**Supermarkets**
+
+- Long product aisles.
+- Shopping carts.
+- Shopping baskets.
+- Refrigerated sections.
+- Fruit and vegetable displays.
+- Packaged goods.
+- Shelves with different products.
+- Checkout counters.
+- Cashiers.
+- Product scanners.
+
+**Furniture stores**
+
+- Sofas.
+- Beds.
+- Tables.
+- Chairs.
+- Wardrobes.
+- Lamps.
+- Carpets.
+- Decorative objects.
+- Complete sample room arrangements.
+
+**Toy stores**
+
+- Colourful toy shelves.
+- Toy vehicles.
+- Building sets.
+- Plush toys.
+- Display stands.
+- Bright shop decorations.
+
+**Food stores and restaurants**
+
+- Counters.
+- Menus.
+- Tables.
+- Chairs.
+- Kitchen areas.
+- Food displays.
+- Staff members.
+- Customer seating.
+
+Every store must have an actual interior, not just an attractive exterior.
+
+## 3.3 Shopping mall
+
+Create a premium multi-floor shopping mall.
+
+It should contain:
+
+- A grand entrance.
+- Large glass windows.
+- Multiple floors.
+- Escalators or elevators where supported.
+- Wide corridors.
+- Shopfronts.
+- Indoor plants.
+- Seating areas.
+- Decorative lighting.
+- Information desks.
+- Food court.
+- Restrooms.
+- Indoor event space.
+- Parking area.
+
+Make the mall feel spacious and luxurious.
+
+The player should be able to walk into it, explore its floors, enter available shops and interact with its environment.
+
+## 3.4 Functional shopping
+
+Implement actual shopping mechanics.
+
+Players should be able to:
+
+1. Enter a shop.
+2. Browse products.
+3. View product details.
+4. See the price.
+5. Purchase available items.
+6. Receive purchased items in their inventory or designated storage.
+7. See their money balance update correctly.
+
+Do not display products that cannot be purchased as if they are functional.
+
+---
+
+# CHAPTER 4 — REALISTIC HUMAN CHARACTERS
+
+This is one of the most important visual upgrades.
+
+The current characters must not look like basic plastic figures, simple mannequins or identical copies.
+
+I want believable, detailed, well-animated 3D human characters.
+
+## 4.1 Character appearance
+
+Improve the character models with:
+
+- Proper human proportions.
+- Detailed heads.
+- Natural facial structure.
+- Properly modelled eyes.
+- Eyebrows.
+- Hair and hairstyles.
+- Ears.
+- Neck and shoulders.
+- Natural body proportions.
+- Properly shaped hands.
+- Individual fingers where supported.
+- Detailed shoes.
+- Realistic clothing geometry.
+
+Use high-quality character models and materials.
+
+Skin should not look like shiny plastic.
+
+Clothing should not look painted directly onto the body.
+
+Use suitable fabric materials, folds, seams, stitching, layered garments and natural movement.
+
+## 4.2 Character variety
+
+Create many different NPC appearances.
+
+Vary:
+
+- Hairstyles.
+- Clothing.
+- Colours.
+- Accessories.
+- Face shapes.
+- Body proportions within natural variation.
+- Age-appropriate character appearances.
+- Occupations.
+- Walking styles.
+- Personalities.
+
+Avoid making every NPC look like the same person with a different shirt.
+
+Create distinct visual identities for shopkeepers, office workers, delivery workers, tourists, villagers, residents, farmers and other roles.
+
+## 4.3 Character animations
+
+Implement proper animation states:
+
+- Idle.
+- Walking.
+- Running.
+- Turning.
+- Standing and talking.
+- Sitting.
+- Standing up.
+- Shopping.
+- Carrying objects.
+- Opening doors.
+- Greeting.
+- Waving.
+- Looking around.
+- Entering vehicles.
+- Exiting vehicles.
+- Eating.
+- Using phones.
+
+Use smooth transitions between animations.
+
+Prevent characters from sliding across the ground, floating above surfaces, snapping between animation states or moving with stiff robotic limbs.
+
+## 4.4 Player character
+
+The player's character must also receive a complete visual and animation upgrade.
+
+Include:
+
+- Detailed clothing.
+- Natural movement.
+- Proper foot placement.
+- Smooth turning.
+- Natural arm movement.
+- Correct camera positioning.
+- Proper animation blending.
+- Customisation support.
+
+If character customisation already exists, improve it rather than replacing it.
+
+---
+
+# CHAPTER 5 — CREATE A POPULATED LIVING CITY
+
+I do not want an empty city.
+
+I want people everywhere, but they must be managed intelligently to protect performance.
+
+## 5.1 NPC density
+
+Populate the world according to location.
+
+For example:
+
+- Shopping districts: busy pedestrian activity.
+- City centres: high pedestrian activity.
+- Residential areas: moderate pedestrian activity.
+- Parks: people sitting, walking and gathering.
+- Villages: smaller groups of residents.
+- Farms: farmers and workers.
+- Beaches: visitors and families.
+- Forests: occasional explorers and wildlife.
+
+Do not simply spawn hundreds of characters in one place.
+
+Create a controlled NPC population system that distributes characters naturally.
+
+## 5.2 NPC intelligence
+
+NPCs should have basic daily routines.
+
+Examples:
+
+- Shopkeepers stay at their stores.
+- Customers enter shops and browse.
+- Office workers travel to offices.
+- Residents walk around their neighbourhood.
+- Farmers work in fields.
+- Restaurant staff serve customers.
+- Pedestrians use sidewalks.
+- Visitors explore public areas.
+
+NPCs should have sensible destinations and avoid walking through walls, buildings, vehicles and other people.
+
+## 5.3 NPC interactions
+
+Allow the player to interact with suitable NPCs.
+
+Examples:
+
+- Greeting.
+- Starting a conversation.
+- Asking for directions.
+- Viewing shop products.
+- Buying products.
+- Receiving simple tasks.
+- Trading where supported.
+
+Provide natural dialogue and visible interaction feedback.
+
+---
+
+# CHAPTER 6 — ADD MONSTERS AND CREATURES
+
+ZYNORA World should include exciting exploration and discovery.
+
+Add a dedicated creature and monster ecosystem.
+
+Do not make the monsters look like ordinary NPCs wearing strange costumes.
+
+They must have distinct silhouettes, anatomy, textures, animations, sounds and behaviours.
+
+The monsters should be original creations belonging to the ZYNORA universe.
+
+## 6.1 Forest monsters
+
+Create several original forest creatures.
+
+Examples:
+
+**The Moss Guardian**
+
+- Large creature with a tree-like body.
+- Bark-like surface.
+- Moss and vegetation growing across its back.
+- Glowing eyes.
+- Heavy but controlled movement.
+- Slow environmental footsteps.
+- A distinctive idle animation.
+
+**The Shadow Stalker**
+
+- Slender fantasy creature.
+- Dark, textured surface.
+- Long silhouette.
+- Distinctive head shape.
+- Subtle glowing markings.
+- Quiet movement.
+- Appears in appropriate forest locations.
+
+**The Crystal Beast**
+
+- Large fantasy creature with crystalline structures.
+- Reflective crystal materials.
+- Distinctive movement.
+- Glowing environmental details.
+- Unique sound design.
+
+## 6.2 Mountain monsters
+
+Create mountain-specific creatures:
+
+- Stone creatures.
+- Snow-covered fantasy animals.
+- Large mountain guardians.
+- Cave-dwelling creatures.
+
+Their appearances should match the environment.
+
+For example, a stone guardian should have detailed rock surfaces, cracks, natural mineral variations and properly connected moving body parts.
+
+## 6.3 Cave monsters
+
+Caves should contain unusual creatures that make exploration interesting.
+
+Create:
+
+- Small cave creatures.
+- Large cave guardians.
+- Bioluminescent creatures.
+- Rare underground fantasy species.
+
+Use atmospheric lighting, environmental sounds and unique creature animations.
+
+## 6.4 Monster behaviour
+
+Monsters should have proper AI behaviour.
+
+Include:
+
+- Idle behaviour.
+- Patrolling.
+- Wandering.
+- Environmental awareness.
+- Detecting nearby players.
+- Following navigation paths.
+- Reacting to sounds where supported.
+- Returning to their home area.
+- Sleeping or resting where appropriate.
+- Avoiding impossible movement through obstacles.
+
+Some monsters should be peaceful, some cautious and some defensive.
+
+Do not make every creature attack the player automatically.
+
+Make their behaviour understandable and consistent.
+
+## 6.5 Creature animation and visual effects
+
+Create:
+
+- Proper walking cycles.
+- Unique idle animations.
+- Turning and looking animations.
+- Creature-specific movement.
+- Environmental reactions.
+- Suitable particle effects.
+- Distinctive sound effects.
+
+Keep fantasy encounters non-graphic. Focus on exploration, discovery, avoidance and imaginative gameplay.
+
+## 6.6 Monster locations
+
+Do not place monsters randomly in shopping malls or crowded residential streets.
+
+Place them in suitable environments:
+
+- Forests.
+- Caves.
+- Mountains.
+- Remote ruins.
+- Special fantasy zones.
+
+Create a creature discovery system so players can learn about creatures they encounter.
+
+---
+
+# CHAPTER 7 — TRANSFORM THE VILLAGE
+
+The village must be visually different from the city.
+
+It should feel peaceful, spacious, natural and full of life.
+
+Create:
+
+- Individual village houses.
+- Narrow village roads.
+- Gardens.
+- Farms.
+- Crop fields.
+- Fruit trees.
+- Small markets.
+- Water ponds.
+- Wells or other suitable water features.
+- Barns.
+- Storage buildings.
+- Animal areas.
+- Village gathering spaces.
+
+### Village houses
+
+Each house should have:
+
+- Unique architecture.
+- Detailed roofs.
+- Windows.
+- Doors.
+- Exterior walls.
+- Small gardens.
+- Fences.
+- Outdoor seating.
+- Interior furniture where enterable.
+
+### Farming
+
+Where implemented, allow players to interact with farms.
+
+Include:
+
+- Planting.
+- Watering.
+- Growing crops.
+- Harvesting.
+- Storing produce.
+
+### Village population
+
+Add:
+
+- Farmers.
+- Shopkeepers.
+- Residents.
+- Visitors.
+- Workers.
+- Animals.
+
+Give them suitable clothing, activities and daily routines.
+
+---
+
+# CHAPTER 8 — MAKE THE WORLD GEOGRAPHICALLY INTERESTING
+
+Create clearly distinguishable regions.
+
+The world should not be one repetitive green landscape.
+
+Design a connected world with:
+
+1. Modern city.
+2. Residential neighbourhood.
+3. Commercial market district.
+4. Industrial district.
+5. Village.
+6. Agricultural countryside.
+7. Dense forest.
+8. Mountain region.
+9. Cave system.
+10. Beach and coastal region.
+11. Lakes and rivers.
+12. Special fantasy exploration areas.
+
+Each region needs its own terrain, vegetation, architecture, atmosphere, lighting and environmental audio.
+
+Create natural transitions between regions.
+
+For example, the city should gradually transition into suburban neighbourhoods, then countryside and eventually village roads.
+
+Do not abruptly place a forest next to an unrelated building with no geographical connection.
+
+---
+
+# CHAPTER 9 — PLAYER MOVEMENT AND STUCK-CHARACTER REPAIR
+
+THIS IS A CRITICAL BUG FIX.
+
+The player currently becomes stuck repeatedly and cannot properly visit locations.
+
+Do not ignore this problem while upgrading the graphics.
+
+## 9.1 Investigate the actual cause
+
+Inspect:
+
+- Character controller.
+- Collider configuration.
+- Physics settings.
+- Terrain collision.
+- Building collision.
+- Doorways.
+- Staircases.
+- Slopes.
+- Ground detection.
+- Input handling.
+- Animation state.
+- Camera state.
+- Teleportation.
+- World streaming.
+- Collision layers.
+- Movement scripts.
+
+Find the real cause. Do not randomly modify settings.
+
+## 9.2 Fix the movement system
+
+The player must move correctly:
+
+- Forward.
+- Backward.
+- Left.
+- Right.
+- Diagonally.
+- Across uneven ground.
+- Up and down slopes.
+- Through doorways.
+- Up stairs.
+- Into and out of buildings.
+- Between different terrain types.
+
+Ensure that the character's movement, collision and animation systems remain synchronized.
+
+## 9.3 Recovery system
+
+Add a functional Recover Character option.
+
+When the system detects a genuine stuck condition, allow the player to recover to a nearby safe position or use a clearly labelled recovery action.
+
+Never place the character inside geometry or teleport them through walls.
+
+Do not use recovery as a substitute for fixing the underlying movement bug.
+
+---
+
+# CHAPTER 10 — CITY AND VILLAGE SPAWN SELECTION
+
+Create a proper location-selection screen when the player begins the game.
+
+The player must be able to choose:
+
+### CITY SPAWN
+
+Spawn at a safe residential area in the city.
+
+### VILLAGE SPAWN
+
+Spawn at a safe location in the village.
+
+Prepare additional spawn options for future expansion, such as:
+
+- Beach.
+- Mountain settlement.
+- Forest cabin.
+- Countryside.
+
+Only display locations that are actually implemented and accessible.
+
+Each location card must include:
+
+- A beautiful location preview.
+- Name.
+- Description.
+- Small map.
+- Selection state.
+- Spawn Here button.
+
+The system must load the selected area correctly and place the player at a verified safe spawn point.
+
+Remember the player's spawn preference.
+
+---
+
+# CHAPTER 11 — PREMIUM ENVIRONMENT AND LIGHTING
+
+The lighting must make the world look like a modern 3D game.
+
+## Daytime
+
+Use:
+
+- Natural sunlight.
+- Realistic shadow direction.
+- Balanced sky illumination.
+- Appropriate material response.
+- Natural environmental colours.
+- Detailed clouds where supported.
+
+## Sunset
+
+Create:
+
+- Warm sunlight.
+- Long shadows.
+- Rich sky colours.
+- Beautiful building illumination.
+- Natural atmospheric depth.
+
+## Night
+
+Create:
+
+- Streetlights.
+- Shop lighting.
+- Apartment window lights.
+- Vehicle lights.
+- Building exterior illumination.
+- Illuminated signs.
+- Appropriate dark areas.
+
+The city should look especially beautiful at night without making everything unnaturally bright.
+
+## Weather
+
+Where supported, implement:
+
+- Clear weather.
+- Cloudy weather.
+- Rain.
+- Fog.
+- Wind.
+- Appropriate environmental reactions.
+
+Rain should affect the appearance of roads and surfaces. Trees should respond naturally to wind. Weather transitions should not cause sudden visual glitches.
+
+---
+
+# CHAPTER 12 — DETAILED OBJECTS AND INTERIORS
+
+Do not use empty interiors.
+
+Create believable rooms with complete arrangements.
+
+### Living rooms
+
+Include:
+
+- Properly modelled sofas.
+- Separate cushions.
+- Fabric materials.
+- Visible stitching.
+- Armrests.
+- Legs.
+- Coffee tables.
+- Rugs.
+- Lamps.
+- Shelves.
+- Wall decorations.
+- Curtains.
+- Television units.
+- Decorative objects.
+
+### Bedrooms
+
+Include:
+
+- Detailed beds.
+- Mattresses.
+- Pillows.
+- Blankets.
+- Bed frames.
+- Wardrobes.
+- Bedside tables.
+- Lamps.
+- Mirrors.
+- Windows.
+- Curtains.
+- Rugs.
+
+### Kitchens
+
+Include:
+
+- Cabinets.
+- Countertops.
+- Sinks.
+- Taps.
+- Refrigerators.
+- Ovens.
+- Cooking surfaces.
+- Storage shelves.
+- Dining furniture.
+- Kitchen utensils.
+
+### Public interiors
+
+Shops, restaurants, offices, hotels and public buildings must also have proper interiors.
+
+Every room should have a purpose and a believable layout.
+
+---
+
+# CHAPTER 13 — VEHICLES AND TRANSPORT
+
+Create a varied transport system.
+
+Include suitable options such as:
+
+- Cars.
+- SUVs.
+- Buses.
+- Motorcycles.
+- Bicycles.
+- Boats.
+
+Vehicles should have:
+
+- Proper body geometry.
+- Wheels.
+- Windows.
+- Lights.
+- Seats.
+- Steering wheels.
+- Doors.
+- Interior dashboards.
+- Materials and reflections.
+
+Implement actual driving and interaction systems where supported.
+
+Vehicles should not simply be decorative objects that cannot be used.
+
+---
+
+# CHAPTER 14 — MAP AND EXPLORATION
+
+Create a proper world map.
+
+The map should show:
+
+- City.
+- Village.
+- Market.
+- Shopping mall.
+- Residential areas.
+- Forest.
+- Mountains.
+- Caves.
+- Beach.
+- Other implemented destinations.
+
+Include:
+
+- Current player position.
+- Destination markers.
+- Navigation routes.
+- Distance indicators.
+- Location names.
+- Discovered and undiscovered areas.
+
+Players must be able to set a destination and navigate to it.
+
+Make sure the navigation route corresponds to actual walkable or drivable paths.
+
+---
+
+# CHAPTER 15 — WORLD PERFORMANCE
+
+A large world must remain playable.
+
+Do not add unlimited NPCs, objects, creatures or effects without considering performance.
+
+Implement where supported:
+
+- Level of detail.
+- Distance-based rendering.
+- Occlusion culling.
+- Object pooling.
+- Efficient collision meshes.
+- NPC activity management.
+- Asset streaming.
+- World chunk loading.
+- Memory management.
+- Efficient lighting.
+
+Keep nearby environments detailed while reducing unnecessary processing for distant objects.
+
+Do not remove all visual detail just to improve performance.
+
+The goal is a beautiful world that remains responsive.
+
+---
+
+# CHAPTER 16 — MANDATORY DEVELOPMENT PROCESS
+
+Do not implement this entire specification as a collection of disconnected visual placeholders.
+
+Follow these phases.
+
+## Phase 1: Audit the current project
+
+Before coding, inspect:
+
+- Which engine and rendering technology are being used?
+- What is the current world structure?
+- Why does the character become stuck?
+- Why is the current world visually repetitive?
+- Which assets are already available?
+- Which features actually work?
+- What is causing performance problems?
+
+Produce a concise technical report.
+
+## Phase 2: Repair core gameplay
+
+Fix:
+
+- Movement.
+- Collision.
+- Camera.
+- Stuck-character recovery.
+- Spawn loading.
+- World navigation.
+
+Test before continuing.
+
+## Phase 3: Build one premium city district
+
+Fully transform one district with:
+
+- Detailed roads.
+- Realistic buildings.
+- Populated sidewalks.
+- Functional shops.
+- A realistic market.
+- NPC interactions.
+- Lighting.
+- Environmental audio.
+
+Do not expand the city until this district demonstrates the required quality.
+
+## Phase 4: Build the village
+
+Create a distinct, detailed village and make it reachable from the city.
+
+Test both spawn options and travel between them.
+
+## Phase 5: Improve characters and NPCs
+
+Implement realistic models, clothing, animation and daily routines.
+
+## Phase 6: Build the creature ecosystem
+
+Implement original monsters, creature models, animations, behaviours and suitable habitats.
+
+## Phase 7: Expand the world
+
+Build the remaining regions using the same visual-quality standard.
+
+## Phase 8: Final testing and optimization
+
+Test the complete playable experience.
+
+---
+
+# CHAPTER 17 — STRICT QUALITY CHECKLIST
+
+Before claiming the upgrade is complete, verify the following:
+
+[ ] The character no longer repeatedly gets stuck.
+
+[ ] The player can walk freely through the playable environment.
+
+[ ] City Spawn works.
+
+[ ] Village Spawn works.
+
+[ ] City and village are connected through accessible routes.
+
+[ ] The market looks like a real, detailed market.
+
+[ ] Shops have proper interiors.
+
+[ ] The shopping mall has multiple detailed areas.
+
+[ ] The city contains a believable population of NPCs.
+
+[ ] NPCs move naturally and perform activities.
+
+[ ] Characters have improved models and animations.
+
+[ ] Monsters have original designs and suitable environments.
+
+[ ] Forests, caves and mountains are visually distinct.
+
+[ ] The environment has proper lighting and shadows.
+
+[ ] Buildings do not look like repeated primitive shapes.
+
+[ ] The map and navigation system work.
+
+[ ] World loading does not trap the player.
+
+[ ] Performance remains stable during exploration.
+
+[ ] The new visual quality is visibly better than the original world.
+
+---
+
+# FINAL INSTRUCTION
+
+I do not want another small update where the existing world looks almost exactly the same.
+
+I want a substantial visual and gameplay transformation.
+
+Prioritize actual implementation over descriptions, placeholders and promises.
+
+Use detailed 3D assets, meaningful world composition, realistic character animation, varied architecture, populated environments and original creature designs.
+
+Do not simply add a few trees, a few people and a monster model to the existing scene.
+
+Redesign the actual playable environments.
+
+If the existing engine cannot support the requested quality, explain exactly why and propose the most practical technical solution instead of pretending.
+
+At the end, provide:
+
+1. The exact bugs discovered.
+2. The exact fixes implemented.
+3. The visual areas redesigned.
+4. The new systems implemented.
+5. The features still incomplete.
+6. Actual gameplay test results.
+7. Any technical limitations.
+
+**ZYNORA WORLD must finally feel like a premium, living, explorable 3D universe — not an empty prototype.**
